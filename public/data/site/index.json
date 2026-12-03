@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build": "2026-12-02T11:46:36Z",
+  "build": "2026-12-03T15:51:03Z",
   "dates": [
     "2026-05-28",
     "2026-05-29",
@@ -185,31 +185,32 @@
     "2026-11-28",
     "2026-11-29",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
-  "repo_count": 236,
+  "repo_count": 237,
   "facets": {
     "category": {
       "AI Agent Framework": 150,
-      "AI Commerce": 50,
+      "AI Commerce": 51,
       "AI Infrastructure": 24,
       "Agentic Enterprise": 12
     },
     "subcategory": {
       "Enterprise Workflow": 86,
-      "Commerce Agent": 46,
-      "Knowledge / RAG": 28,
+      "Commerce Agent": 47,
+      "Knowledge / RAG": 29,
       "Agent Runtime": 25,
       "Evaluation / Observability": 22,
       "Product Intelligence": 5,
       "AI Application Platform": 4,
-      "Infrastructure": 4,
-      "AI Agent Framework": 3
+      "AI Agent Framework": 3,
+      "Infrastructure": 3
     },
     "language": {
       "Python": 101,
       "TypeScript": 65,
-      "Unknown": 15,
+      "Unknown": 16,
       "HTML": 10,
       "Go": 9,
       "JavaScript": 9,
@@ -221,7 +222,7 @@
       "Markdown": 1
     },
     "action_level": {
-      "clone and test": 95,
+      "clone and test": 96,
       "prototype pattern": 87,
       "read docs": 28,
       "strategic watch": 20,
