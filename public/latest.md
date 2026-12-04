@@ -1,4 +1,4 @@
-# GitHub Top Star AI & Agent 90-Day Radar - 2026-12-03
+# GitHub Top Star AI & Agent 90-Day Radar - 2026-12-04
 
 Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas relevant to Leap Agent Commerce OS / Leap Agentic Enterprise OS.
 
@@ -12,7 +12,7 @@ Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas 
 - Agentic Enterprise OS signal: ascending-llc/jarvis-registry
 - Active in last 7 days: 49
 - Active in last 30 days: 50
-- Watchlist flags: docs need review (43), enterprise control gap (39), quality gate unclear (34), license unknown (1)
+- Watchlist flags: docs need review (43), enterprise control gap (41), quality gate unclear (36), license unknown (1)
 - Method: GitHub Search API, recently created and recently active repositories, sorted by momentum, stars, and Leap relevance.
 
 ## 90-Day Trend Signals
@@ -26,24 +26,24 @@ Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas 
 
 ### Language Distribution
 
-- Python: 24
-- TypeScript: 15
+- Python: 25
+- TypeScript: 14
 - Java: 3
-- Go: 2
 - Unknown: 2
+- Go: 1
 - HTML: 1
 
 ### Maturity Distribution
 
-- ecosystem leader: 25
+- ecosystem leader: 28
 - established: 13
-- emerging: 7
 - scaling: 5
+- emerging: 4
 
 ### Action Distribution
 
-- prototype pattern: 23
-- clone and test: 14
+- prototype pattern: 24
+- clone and test: 13
 - strategic watch: 12
 - read docs: 1
 
@@ -51,27 +51,27 @@ Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas 
 
 - Enterprise Workflow: 26
 - Knowledge / RAG: 10
-- Agent Runtime: 4
+- Agent Runtime: 5
 - Commerce Agent: 4
-- Evaluation / Observability: 4
+- Evaluation / Observability: 3
 - Product Intelligence: 2
 
 ### Watchlist Flags
 
 - docs need review: 43
-- enterprise control gap: 39
-- quality gate unclear: 34
+- enterprise control gap: 41
+- quality gate unclear: 36
 - license unknown: 1
 
 ### Top Momentum Repositories
 
 | Repository | Momentum | Stars/day | Days Since Push | Review |
 | --- | ---: | ---: | ---: | --- |
-| ascending-llc/jarvis-registry | 99 | 10.05 | 0 | Scaling project with 10.1 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
-| rocketride-org/rocketride-server | 99 | 67.60 | 0 | Ecosystem Leader project with 67.6 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
+| ascending-llc/jarvis-registry | 99 | 10.09 | 0 | Scaling project with 10.1 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
+| rocketride-org/rocketride-server | 99 | 67.34 | 0 | Ecosystem Leader project with 67.3 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
 | dataelement/bisheng | 99 | 10.50 | 0 | Established project with 10.5 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
 | deepset-ai/haystack | 98 | 10.54 | 0 | Ecosystem Leader project with 10.5 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
-| paperclipai/paperclip | 98 | 431.74 | 0 | Ecosystem Leader project with 431.7 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
+| paperclipai/paperclip | 98 | 431.41 | 0 | Ecosystem Leader project with 431.4 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'. |
 
 ## Follow-Up Backlog
 
@@ -92,56 +92,56 @@ Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas 
 
 | Repository | Author | Stars | Stars/day | Momentum | Category | Subcategory | Strategic | Action | URL |
 | --- | --- | ---: | ---: | ---: | --- | --- | ---: | --- | --- |
-| jarvis-registry | ascending-llc | 4272 | 10.05 | 99 | Agentic Enterprise | Enterprise Workflow | 97 | strategic watch | https://github.com/ascending-llc/jarvis-registry |
-| haystack | deepset-ai | 27161 | 10.54 | 98 | AI Agent Framework | Enterprise Workflow | 95 | strategic watch | https://github.com/deepset-ai/haystack |
-| rocketride-server | rocketride-org | 19943 | 67.60 | 99 | Agentic Enterprise | Enterprise Workflow | 91 | strategic watch | https://github.com/rocketride-org/rocketride-server |
-| bisheng | dataelement | 12523 | 10.50 | 99 | Agentic Enterprise | Enterprise Workflow | 91 | strategic watch | https://github.com/dataelement/bisheng |
-| dify | langgenius | 162368 | 121.99 | 97 | AI Agent Framework | Enterprise Workflow | 87 | strategic watch | https://github.com/langgenius/dify |
-| paperclip | paperclipai | 119159 | 431.74 | 98 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/paperclipai/paperclip |
-| deer-flow | bytedance | 86100 | 149.74 | 97 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/bytedance/deer-flow |
-| ruflo | ruvnet | 82819 | 150.85 | 94 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/ruvnet/ruflo |
-| nocobase | nocobase | 25113 | 11.26 | 94 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/nocobase/nocobase |
-| agentic-awesome-skills | sickn33 | 50781 | 157.22 | 95 | AI Agent Framework | Product Intelligence | 81 | strategic watch | https://github.com/sickn33/agentic-awesome-skills |
-| mlflow | mlflow | 29067 | 9.37 | 94 | AI Infrastructure | Evaluation / Observability | 81 | strategic watch | https://github.com/mlflow/mlflow |
-| DocsGPT | arc53 | 18394 | 13.14 | 94 | Agentic Enterprise | Knowledge / RAG | 81 | strategic watch | https://github.com/arc53/DocsGPT |
-| adk-python | google | 22506 | 36.83 | 96 | AI Agent Framework | Evaluation / Observability | 75 | prototype pattern | https://github.com/google/adk-python |
-| agent-orchestrator | OrchestratorInc | 15418 | 52.62 | 94 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/OrchestratorInc/agent-orchestrator |
-| langchain4j | langchain4j | 13478 | 10.68 | 96 | AI Agent Framework | Knowledge / RAG | 75 | prototype pattern | https://github.com/langchain4j/langchain4j |
-| omnigent | omnigent-ai | 11666 | 66.66 | 96 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/omnigent-ai/omnigent |
-| skillhub | iflytek | 5524 | 20.69 | 95 | Agentic Enterprise | Enterprise Workflow | 75 | prototype pattern | https://github.com/iflytek/skillhub |
-| agentes-chat | agentes-chat | 2183 | 90.96 | 96 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/agentes-chat/agentes-chat |
-| nanobot | HKUDS | 50527 | 165.66 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/HKUDS/nanobot |
-| openai-agents-python | openai | 31010 | 49.07 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/openai/openai-agents-python |
-| agency-agents-zh | jnMetaCode | 22501 | 82.72 | 96 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/jnMetaCode/agency-agents-zh |
-| ekko-studio | EKKOLearnAI | 11854 | 50.23 | 94 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/EKKOLearnAI/ekko-studio |
-| spring-ai-alibaba | alibaba | 11212 | 13.76 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/alibaba/spring-ai-alibaba |
-| artex | failsafe-security | 1119 | 48.65 | 94 | AI Agent Framework | Enterprise Workflow | 71 | prototype pattern | https://github.com/failsafe-security/artex |
-| langchain | langchain-ai | 150347 | 99.70 | 95 | Agentic Enterprise | Knowledge / RAG | 69 | prototype pattern | https://github.com/langchain-ai/langchain |
-| CowAgent | zhayujie | 48201 | 30.53 | 95 | AI Agent Framework | Knowledge / RAG | 69 | prototype pattern | https://github.com/zhayujie/CowAgent |
-| langgraph | langchain-ai | 45770 | 37.76 | 95 | Agentic Enterprise | Knowledge / RAG | 69 | prototype pattern | https://github.com/langchain-ai/langgraph |
-| langfuse | langfuse | 38171 | 29.48 | 91 | AI Infrastructure | Evaluation / Observability | 69 | prototype pattern | https://github.com/langfuse/langfuse |
-| FastGPT | labring | 30138 | 21.85 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/labring/FastGPT |
-| activepieces | activepieces | 25857 | 17.70 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/activepieces/activepieces |
-| CompanyOS | kortix-ai | 20851 | 26.43 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/kortix-ai/CompanyOS |
-| munder-difflin | HarnessMD | 10396 | 55.89 | 94 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/HarnessMD/munder-difflin |
-| self-hosted-ai-starter-kit | n8n-io | 15420 | 15.21 | 95 | AI Agent Framework | Enterprise Workflow | 68 | prototype pattern | https://github.com/n8n-io/self-hosted-ai-starter-kit |
-| Tracekit | Cygnux-Labs | 1023 | 15.04 | 94 | AI Agent Framework | Evaluation / Observability | 67 | prototype pattern | https://github.com/Cygnux-Labs/Tracekit |
-| tarobird | cloveric | 391 | 13.96 | 95 | AI Agent Framework | Enterprise Workflow | 65 | prototype pattern | https://github.com/cloveric/tarobird |
-| LibreChat | LibreChat-AI | 47794 | 34.38 | 95 | AI Agent Framework | Knowledge / RAG | 63 | clone and test | https://github.com/LibreChat-AI/LibreChat |
-| WeKnora | Tencent | 38766 | 77.69 | 94 | AI Infrastructure | Knowledge / RAG | 63 | clone and test | https://github.com/Tencent/WeKnora |
-| QuantDinger | OpenByteInc | 14178 | 41.70 | 95 | AI Agent Framework | Agent Runtime | 63 | clone and test | https://github.com/OpenByteInc/QuantDinger |
-| PraisonAI | MervinPraison | 9849 | 9.96 | 94 | AI Agent Framework | Agent Runtime | 63 | clone and test | https://github.com/MervinPraison/PraisonAI |
-| iPolloWork | Devin-AXIS | 7558 | 16.25 | 95 | AI Agent Framework | Knowledge / RAG | 63 | clone and test | https://github.com/Devin-AXIS/iPolloWork |
-| future-agi | future-agi | 2309 | 10.31 | 95 | AI Infrastructure | Knowledge / RAG | 63 | clone and test | https://github.com/future-agi/future-agi |
-| PrestaShop-Upgrade-Toolbox | PrestaShopCorp | 14 | 7.00 | 80 | AI Commerce | Commerce Agent | 63 | clone and test | https://github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox |
-| recommenders | recommenders-team | 22026 | 7.35 | 79 | AI Commerce | Product Intelligence | 59 | clone and test | https://github.com/recommenders-team/recommenders |
-| vn-law-check | mhfed | 520 | 16.77 | 94 | AI Commerce | Commerce Agent | 58 | clone and test | https://github.com/mhfed/vn-law-check |
-| tucano | eduwxyz | 511 | 14.19 | 94 | AI Agent Framework | Agent Runtime | 58 | clone and test | https://github.com/eduwxyz/tucano |
-| Vibe-Trading | HKUDS | 39564 | 160.83 | 94 | AI Agent Framework | Agent Runtime | 57 | clone and test | https://github.com/HKUDS/Vibe-Trading |
-| aidlc-workflows | awslabs | 6398 | 16.62 | 94 | AI Agent Framework | Enterprise Workflow | 57 | clone and test | https://github.com/awslabs/aidlc-workflows |
-| ai-agent-automation-ecommerce-independent-store-overseas-business-guide | gutrfgtd-cyber | 14 | 14.00 | 78 | AI Commerce | Commerce Agent | 56 | clone and test | https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide |
-| ai-engineering-course | amitshekhariitbhu | 812 | 11.44 | 94 | AI Infrastructure | Knowledge / RAG | 55 | clone and test | https://github.com/amitshekhariitbhu/ai-engineering-course |
-| zgg-find-ecommerce-skills | zarockfat | 222 | 11.68 | 78 | AI Commerce | Commerce Agent | 38 | read docs | https://github.com/zarockfat/zgg-find-ecommerce-skills |
+| jarvis-registry | ascending-llc | 4299 | 10.09 | 99 | Agentic Enterprise | Enterprise Workflow | 97 | strategic watch | https://github.com/ascending-llc/jarvis-registry |
+| haystack | deepset-ai | 27173 | 10.54 | 98 | AI Agent Framework | Enterprise Workflow | 95 | strategic watch | https://github.com/deepset-ai/haystack |
+| rocketride-server | rocketride-org | 19934 | 67.34 | 99 | Agentic Enterprise | Enterprise Workflow | 91 | strategic watch | https://github.com/rocketride-org/rocketride-server |
+| bisheng | dataelement | 12538 | 10.50 | 99 | Agentic Enterprise | Enterprise Workflow | 91 | strategic watch | https://github.com/dataelement/bisheng |
+| dify | langgenius | 162428 | 121.94 | 97 | AI Agent Framework | Enterprise Workflow | 87 | strategic watch | https://github.com/langgenius/dify |
+| paperclip | paperclipai | 119501 | 431.41 | 98 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/paperclipai/paperclip |
+| deer-flow | bytedance | 86133 | 149.54 | 97 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/bytedance/deer-flow |
+| ruflo | ruvnet | 82858 | 150.65 | 94 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/ruvnet/ruflo |
+| nocobase | nocobase | 25134 | 11.26 | 94 | AI Agent Framework | Enterprise Workflow | 85 | strategic watch | https://github.com/nocobase/nocobase |
+| agentic-awesome-skills | sickn33 | 50836 | 156.90 | 96 | AI Agent Framework | Product Intelligence | 81 | strategic watch | https://github.com/sickn33/agentic-awesome-skills |
+| mlflow | mlflow | 29090 | 9.37 | 94 | AI Infrastructure | Evaluation / Observability | 81 | strategic watch | https://github.com/mlflow/mlflow |
+| DocsGPT | arc53 | 18398 | 13.13 | 94 | Agentic Enterprise | Knowledge / RAG | 81 | strategic watch | https://github.com/arc53/DocsGPT |
+| eCommerce-Skills | nexscope-ai | 1619 | 6.20 | 78 | AI Commerce | Commerce Agent | 79 | prototype pattern | https://github.com/nexscope-ai/eCommerce-Skills |
+| adk-python | google | 22540 | 36.83 | 96 | AI Agent Framework | Evaluation / Observability | 75 | prototype pattern | https://github.com/google/adk-python |
+| agent-orchestrator | OrchestratorInc | 15461 | 52.59 | 94 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/OrchestratorInc/agent-orchestrator |
+| langchain4j | langchain4j | 13480 | 10.67 | 96 | AI Agent Framework | Knowledge / RAG | 75 | prototype pattern | https://github.com/langchain4j/langchain4j |
+| omnigent | omnigent-ai | 11683 | 66.38 | 96 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/omnigent-ai/omnigent |
+| dograh | dograh-hq | 6328 | 14.03 | 96 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/dograh-hq/dograh |
+| skillhub | iflytek | 5530 | 20.63 | 95 | Agentic Enterprise | Enterprise Workflow | 75 | prototype pattern | https://github.com/iflytek/skillhub |
+| agentes-chat | agentes-chat | 2198 | 87.92 | 96 | AI Agent Framework | Enterprise Workflow | 75 | prototype pattern | https://github.com/agentes-chat/agentes-chat |
+| nanobot | HKUDS | 50550 | 165.20 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/HKUDS/nanobot |
+| openai-agents-python | openai | 31043 | 49.04 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/openai/openai-agents-python |
+| agency-agents-zh | jnMetaCode | 22527 | 82.52 | 95 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/jnMetaCode/agency-agents-zh |
+| ekko-studio | EKKOLearnAI | 11858 | 50.03 | 94 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/EKKOLearnAI/ekko-studio |
+| spring-ai-alibaba | alibaba | 11219 | 13.75 | 97 | AI Agent Framework | Enterprise Workflow | 73 | prototype pattern | https://github.com/alibaba/spring-ai-alibaba |
+| langchain | langchain-ai | 150392 | 99.66 | 95 | Agentic Enterprise | Knowledge / RAG | 69 | prototype pattern | https://github.com/langchain-ai/langchain |
+| CowAgent | zhayujie | 48225 | 30.52 | 95 | AI Agent Framework | Knowledge / RAG | 69 | prototype pattern | https://github.com/zhayujie/CowAgent |
+| langgraph | langchain-ai | 45829 | 37.78 | 95 | Agentic Enterprise | Knowledge / RAG | 69 | prototype pattern | https://github.com/langchain-ai/langgraph |
+| langfuse | langfuse | 38219 | 29.49 | 91 | AI Infrastructure | Evaluation / Observability | 69 | prototype pattern | https://github.com/langfuse/langfuse |
+| FastGPT | labring | 30144 | 21.84 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/labring/FastGPT |
+| activepieces | activepieces | 25874 | 17.70 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/activepieces/activepieces |
+| CompanyOS | kortix-ai | 20859 | 26.40 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/kortix-ai/CompanyOS |
+| hive | aden-hive | 11203 | 34.37 | 95 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/aden-hive/hive |
+| munder-difflin | HarnessMD | 10428 | 55.76 | 94 | AI Agent Framework | Enterprise Workflow | 69 | prototype pattern | https://github.com/HarnessMD/munder-difflin |
+| self-hosted-ai-starter-kit | n8n-io | 15422 | 15.19 | 94 | AI Agent Framework | Enterprise Workflow | 68 | prototype pattern | https://github.com/n8n-io/self-hosted-ai-starter-kit |
+| tarobird | cloveric | 413 | 14.24 | 95 | AI Agent Framework | Enterprise Workflow | 66 | prototype pattern | https://github.com/cloveric/tarobird |
+| LibreChat | LibreChat-AI | 47839 | 34.39 | 95 | AI Agent Framework | Knowledge / RAG | 63 | clone and test | https://github.com/LibreChat-AI/LibreChat |
+| WeKnora | Tencent | 38859 | 77.72 | 94 | AI Infrastructure | Knowledge / RAG | 63 | clone and test | https://github.com/Tencent/WeKnora |
+| QuantDinger | OpenByteInc | 14209 | 41.67 | 95 | AI Agent Framework | Agent Runtime | 63 | clone and test | https://github.com/OpenByteInc/QuantDinger |
+| PraisonAI | MervinPraison | 9858 | 9.96 | 94 | AI Agent Framework | Agent Runtime | 63 | clone and test | https://github.com/MervinPraison/PraisonAI |
+| iPolloWork | Devin-AXIS | 7563 | 16.23 | 95 | AI Agent Framework | Knowledge / RAG | 63 | clone and test | https://github.com/Devin-AXIS/iPolloWork |
+| future-agi | future-agi | 2313 | 10.28 | 95 | AI Infrastructure | Knowledge / RAG | 63 | clone and test | https://github.com/future-agi/future-agi |
+| recommenders | recommenders-team | 22025 | 7.35 | 82 | AI Commerce | Product Intelligence | 59 | clone and test | https://github.com/recommenders-team/recommenders |
+| vn-law-check | mhfed | 520 | 16.25 | 93 | AI Commerce | Commerce Agent | 58 | clone and test | https://github.com/mhfed/vn-law-check |
+| Vibe-Trading | HKUDS | 39619 | 160.40 | 94 | AI Agent Framework | Agent Runtime | 57 | clone and test | https://github.com/HKUDS/Vibe-Trading |
+| cc-haha | NanmiCoder | 15721 | 63.39 | 94 | AI Agent Framework | Agent Runtime | 57 | clone and test | https://github.com/NanmiCoder/cc-haha |
+| nasiko | Nasiko-Labs | 11911 | 40.38 | 94 | AI Agent Framework | Agent Runtime | 57 | clone and test | https://github.com/Nasiko-Labs/nasiko |
+| ai-agent-automation-ecommerce-independent-store-overseas-business-guide | gutrfgtd-cyber | 23 | 23.00 | 77 | AI Commerce | Commerce Agent | 56 | clone and test | https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide |
+| ai-engineering-course | amitshekhariitbhu | 815 | 11.32 | 94 | AI Infrastructure | Knowledge / RAG | 55 | clone and test | https://github.com/amitshekhariitbhu/ai-engineering-course |
+| zgg-find-ecommerce-skills | zarockfat | 230 | 11.50 | 77 | AI Commerce | Commerce Agent | 38 | read docs | https://github.com/zarockfat/zgg-find-ecommerce-skills |
 
 ## Detailed Notes
 
@@ -150,12 +150,12 @@ Focus: AI agents, Agentic Enterprise, AI commerce, AI infrastructure, and ideas 
 - URL: https://github.com/ascending-llc/jarvis-registry
 - Author: ascending-llc
 - Language: Python
-- Stars: 4272
-- Forks: 651
-- Age days: 425
+- Stars: 4299
+- Forks: 653
+- Age days: 426
 - Days since push: 0
-- Stars/day: 10.05
-- Fork ratio: 0.1524
+- Stars/day: 10.09
+- Fork ratio: 0.1519
 - Momentum score: 99/100
 - Maturity level: scaling
 - Function category: Agentic Enterprise
@@ -197,12 +197,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/deepset-ai/haystack
 - Author: deepset-ai
 - Language: Python
-- Stars: 27161
+- Stars: 27173
 - Forks: 3542
-- Age days: 2576
+- Age days: 2577
 - Days since push: 0
 - Stars/day: 10.54
-- Fork ratio: 0.1304
+- Fork ratio: 0.1303
 - Momentum score: 98/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -246,12 +246,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/rocketride-org/rocketride-server
 - Author: rocketride-org
 - Language: Python
-- Stars: 19943
-- Forks: 8613
-- Age days: 295
+- Stars: 19934
+- Forks: 8612
+- Age days: 296
 - Days since push: 0
-- Stars/day: 67.60
-- Fork ratio: 0.4319
+- Stars/day: 67.34
+- Fork ratio: 0.4320
 - Momentum score: 99/100
 - Maturity level: ecosystem leader
 - Function category: Agentic Enterprise
@@ -264,7 +264,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: enterprise control gap
 - Description: RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.
-- Repository review: Ecosystem Leader project with 67.6 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 67.3 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: agent-framework, agent-harness, agent-orchestration, agentic-ai, ai-agents, ai-observability, cpp, document-processing, llm, llmops, mcp, mcp-server, meta-harness, model-context-protocol, open-source, rag, self-hosted, visual-programming, vscode-extension, workflow-engine
 
 #### Modules
@@ -295,9 +295,9 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/dataelement/bisheng
 - Author: dataelement
 - Language: Python
-- Stars: 12523
-- Forks: 2075
-- Age days: 1193
+- Stars: 12538
+- Forks: 2078
+- Age days: 1194
 - Days since push: 0
 - Stars/day: 10.50
 - Fork ratio: 0.1657
@@ -343,12 +343,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/langgenius/dify
 - Author: langgenius
 - Language: Python
-- Stars: 162368
-- Forks: 25646
-- Age days: 1331
+- Stars: 162428
+- Forks: 25656
+- Age days: 1332
 - Days since push: 0
-- Stars/day: 121.99
-- Fork ratio: 0.1579
+- Stars/day: 121.94
+- Fork ratio: 0.1580
 - Momentum score: 97/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -361,7 +361,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-- Repository review: Ecosystem Leader project with 122.0 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 121.9 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: agent, agentic-ai, agentic-framework, agentic-workflow, ai, automation, claude, deepseek, genai, gpt, llm, low-code, mcp, nextjs, no-code, openai, python, skills, workflow
 
 #### Modules
@@ -392,12 +392,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/paperclipai/paperclip
 - Author: paperclipai
 - Language: TypeScript
-- Stars: 119159
-- Forks: 19851
-- Age days: 276
+- Stars: 119501
+- Forks: 19920
+- Age days: 277
 - Days since push: 0
-- Stars/day: 431.74
-- Fork ratio: 0.1666
+- Stars/day: 431.41
+- Fork ratio: 0.1667
 - Momentum score: 98/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -410,7 +410,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: docs need review, quality gate unclear
 - Description: The open-source app everyone uses to manage agents at work
-- Repository review: Ecosystem Leader project with 431.7 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 431.4 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: acpx, agent-orchestration, agent-skills, agentic-ai, ai-agents, ai-engineering, ai-governance, ai-tools, autonomous-agents, claude, claude-code, claude-skills, codex, hermes, llm, mcp, multi-agent, openclaw, project-management, workflow-automation
 
 #### Modules
@@ -437,11 +437,11 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/bytedance/deer-flow
 - Author: bytedance
 - Language: Python
-- Stars: 86100
-- Forks: 12166
-- Age days: 575
+- Stars: 86133
+- Forks: 12170
+- Age days: 576
 - Days since push: 0
-- Stars/day: 149.74
+- Stars/day: 149.54
 - Fork ratio: 0.1413
 - Momentum score: 97/100
 - Maturity level: ecosystem leader
@@ -455,7 +455,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-- Repository review: Ecosystem Leader project with 149.7 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 149.5 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: agent, agentic, agentic-framework, agentic-workflow, ai, ai-agents, deep-research, harness, langchain, langgraph, langmanus, llm, multi-agent, nodejs, podcast, python, superagent, typescript
 
 #### Modules
@@ -485,12 +485,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/ruvnet/ruflo
 - Author: ruvnet
 - Language: TypeScript
-- Stars: 82819
-- Forks: 9760
-- Age days: 549
+- Stars: 82858
+- Forks: 9776
+- Age days: 550
 - Days since push: 0
-- Stars/day: 150.85
-- Fork ratio: 0.1178
+- Stars/day: 150.65
+- Fork ratio: 0.1180
 - Momentum score: 94/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -503,7 +503,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-- Repository review: Ecosystem Leader project with 150.9 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 150.7 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: agent-memory, agent-orchestration, agentic-ai, agentic-workflow, ai-agents, autonomous-agents, claude, claude-code, codex, hnsw, mcp, mcp-server, multi-agent, multi-agent-systems, plugins, rvf, swarm, swarm-intelligence, typescript, vector-search
 
 #### Modules
@@ -533,9 +533,9 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/nocobase/nocobase
 - Author: nocobase
 - Language: TypeScript
-- Stars: 25113
-- Forks: 2963
-- Age days: 2231
+- Stars: 25134
+- Forks: 2967
+- Age days: 2232
 - Days since push: 0
 - Stars/day: 11.26
 - Fork ratio: 0.1180
@@ -578,13 +578,13 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/sickn33/agentic-awesome-skills
 - Author: sickn33
 - Language: Python
-- Stars: 50781
-- Forks: 7368
-- Age days: 323
-- Days since push: 1
-- Stars/day: 157.22
-- Fork ratio: 0.1451
-- Momentum score: 95/100
+- Stars: 50836
+- Forks: 7381
+- Age days: 324
+- Days since push: 0
+- Stars/day: 156.90
+- Fork ratio: 0.1452
+- Momentum score: 96/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
 - Subcategory: Product Intelligence
@@ -596,7 +596,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Assign owner to track releases, ecosystem adoption, license posture, and architecture fit weekly.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- Repository review: Ecosystem Leader project with 157.2 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'strategic watch'.
+- Repository review: Ecosystem Leader project with 156.9 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'strategic watch'.
 - Topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding, ai-workflows, antigravity, antigravity-skills, claude-code, claude-code-skills, codex-cli, codex-skills, cursor, cursor-skills, developer-tools, gemini-cli, gemini-skills, kiro, mcp, skill-library
 
 #### Modules
@@ -623,9 +623,9 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/mlflow/mlflow
 - Author: mlflow
 - Language: Python
-- Stars: 29067
-- Forks: 6696
-- Age days: 3103
+- Stars: 29090
+- Forks: 6702
+- Age days: 3104
 - Days since push: 0
 - Stars/day: 9.37
 - Fork ratio: 0.2304
@@ -670,12 +670,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/arc53/DocsGPT
 - Author: arc53
 - Language: Python
-- Stars: 18394
-- Forks: 2281
-- Age days: 1400
+- Stars: 18398
+- Forks: 2283
+- Age days: 1401
 - Days since push: 0
-- Stars/day: 13.14
-- Fork ratio: 0.1240
+- Stars/day: 13.13
+- Fork ratio: 0.1241
 - Momentum score: 94/100
 - Maturity level: established
 - Function category: Agentic Enterprise
@@ -713,14 +713,61 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 13. google/adk-python
+### 13. nexscope-ai/eCommerce-Skills
+
+- URL: https://github.com/nexscope-ai/eCommerce-Skills
+- Author: nexscope-ai
+- Language: Python
+- Stars: 1619
+- Forks: 214
+- Age days: 261
+- Days since push: 0
+- Stars/day: 6.20
+- Fork ratio: 0.1322
+- Momentum score: 78/100
+- Maturity level: scaling
+- Function category: AI Commerce
+- Subcategory: Commerce Agent
+- Relevance score: 39
+- Commerce score: 9/15
+- Enterprise score: 6/15
+- Strategic score: 79/100
+- Recommended action: prototype pattern
+- Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
+- Risk flags: docs need review, enterprise control gap, quality gate unclear
+- Description: E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.
+- Repository review: Scaling project with 6.2 stars/day, actively maintained, and 78/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Topics: agent-skills, ai, ai-agent-skills, ai-agents, amazon-seller-tools, claude-code-skills, claude-skills, ecommerce, openclaw-skills, shopify-tools, tiktok-shop-automation
+
+#### Modules
+
+- Agent runtime
+- Workflow orchestration
+- Tool integration
+- Product intelligence
+- Recommendation engine
+
+#### Application Scenarios
+
+- Build task-oriented AI agents with tool use and planning.
+- Improve AI shopping discovery, product comparison, and conversion assistance.
+
+#### Leap Agent Commerce OS Learning
+
+Useful for Leap Agent Commerce OS as a reference for product discovery, shopping copilots, merchant automation, or conversion-oriented agent workflows.
+
+#### Leap Agentic Enterprise OS Learning
+
+Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
+
+### 14. google/adk-python
 
 - URL: https://github.com/google/adk-python
 - Author: google
 - Language: Python
-- Stars: 22506
-- Forks: 4493
-- Age days: 611
+- Stars: 22540
+- Forks: 4498
+- Age days: 612
 - Days since push: 0
 - Stars/day: 36.83
 - Fork ratio: 0.1996
@@ -759,17 +806,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 14. OrchestratorInc/agent-orchestrator
+### 15. OrchestratorInc/agent-orchestrator
 
 - URL: https://github.com/OrchestratorInc/agent-orchestrator
 - Author: OrchestratorInc
 - Language: TypeScript
-- Stars: 15418
-- Forks: 2117
-- Age days: 293
+- Stars: 15461
+- Forks: 2121
+- Age days: 294
 - Days since push: 0
-- Stars/day: 52.62
-- Fork ratio: 0.1373
+- Stars/day: 52.59
+- Fork ratio: 0.1372
 - Momentum score: 94/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -803,17 +850,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 15. langchain4j/langchain4j
+### 16. langchain4j/langchain4j
 
 - URL: https://github.com/langchain4j/langchain4j
 - Author: langchain4j
 - Language: Java
-- Stars: 13478
-- Forks: 2731
-- Age days: 1262
+- Stars: 13480
+- Forks: 2730
+- Age days: 1263
 - Days since push: 0
-- Stars/day: 10.68
-- Fork ratio: 0.2026
+- Stars/day: 10.67
+- Fork ratio: 0.2025
 - Momentum score: 96/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -851,16 +898,16 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 16. omnigent-ai/omnigent
+### 17. omnigent-ai/omnigent
 
 - URL: https://github.com/omnigent-ai/omnigent
 - Author: omnigent-ai
 - Language: Python
-- Stars: 11666
-- Forks: 1973
-- Age days: 175
+- Stars: 11683
+- Forks: 1976
+- Age days: 176
 - Days since push: 0
-- Stars/day: 66.66
+- Stars/day: 66.38
 - Fork ratio: 0.1691
 - Momentum score: 96/100
 - Maturity level: established
@@ -874,7 +921,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, quality gate unclear
 - Description: Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
-- Repository review: Established project with 66.7 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Established project with 66.4 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent-framework, agent-governance, agent-orchestration, agents, ai, ai-agent, ai-agents, claude-code, codex, coding-agents, developer-tools, llm, ml, multi-agent, python, sandbox
 
 #### Modules
@@ -895,17 +942,62 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 17. iflytek/skillhub
+### 18. dograh-hq/dograh
+
+- URL: https://github.com/dograh-hq/dograh
+- Author: dograh-hq
+- Language: Python
+- Stars: 6328
+- Forks: 1651
+- Age days: 451
+- Days since push: 0
+- Stars/day: 14.03
+- Fork ratio: 0.2609
+- Momentum score: 96/100
+- Maturity level: established
+- Function category: AI Agent Framework
+- Subcategory: Enterprise Workflow
+- Relevance score: 39
+- Commerce score: 6/15
+- Enterprise score: 6/15
+- Strategic score: 75/100
+- Recommended action: prototype pattern
+- Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
+- Risk flags: docs need review, enterprise control gap, quality gate unclear
+- Description: Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.
+- Repository review: Established project with 14.0 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Topics: ai-calling, asterisk-ari, conversational-ai, inbound-calls, local-llm, no-code, on-prem-voice-agent-platform, open-source, open-source-voice-ai, outbound-calls, pipecat, python, self-hosted, speech-to-speech, speech-to-text, telephony, text-to-speech, vapi-alternative, voice-agents, voice-ai-platform
+
+#### Modules
+
+- Agent runtime
+- Workflow orchestration
+- Tool integration
+
+#### Application Scenarios
+
+- Build task-oriented AI agents with tool use and planning.
+- Automate enterprise workflows and internal knowledge operations.
+
+#### Leap Agent Commerce OS Learning
+
+Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
+
+#### Leap Agentic Enterprise OS Learning
+
+Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
+
+### 19. iflytek/skillhub
 
 - URL: https://github.com/iflytek/skillhub
 - Author: iflytek
 - Language: Java
-- Stars: 5524
+- Stars: 5530
 - Forks: 828
-- Age days: 267
+- Age days: 268
 - Days since push: 0
-- Stars/day: 20.69
-- Fork ratio: 0.1499
+- Stars/day: 20.63
+- Fork ratio: 0.1497
 - Momentum score: 95/100
 - Maturity level: established
 - Function category: Agentic Enterprise
@@ -918,7 +1010,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: quality gate unclear
 - Description: Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.
-- Repository review: Established project with 20.7 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Established project with 20.6 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent-framework, ai-agent, ai-governance, ai-infrastructure, ai-orchestration, audit-log, dsh-plugin, enterprise-ai, iflytek-astron, openclaw, openclaw-skills, rbac, skill, skill-hub, skill-management, skill-manager, skill-registry, skills, version-control
 
 #### Modules
@@ -940,17 +1032,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 18. agentes-chat/agentes-chat
+### 20. agentes-chat/agentes-chat
 
 - URL: https://github.com/agentes-chat/agentes-chat
 - Author: agentes-chat
 - Language: TypeScript
-- Stars: 2183
-- Forks: 458
-- Age days: 24
+- Stars: 2198
+- Forks: 461
+- Age days: 25
 - Days since push: 0
-- Stars/day: 90.96
-- Fork ratio: 0.2098
+- Stars/day: 87.92
+- Fork ratio: 0.2097
 - Momentum score: 96/100
 - Maturity level: scaling
 - Function category: AI Agent Framework
@@ -963,7 +1055,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: quality gate unclear
 - Description: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.
-- Repository review: Scaling project with 91.0 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Scaling project with 87.9 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agentic-ai, ai-agents, browser-automation, chat, claude, claude-code, codex, collaboration, computer-use, docker-compose, gemini, grok, grok-bot-alternative, human-in-the-loop, llm, mcp, multi-agent, openai, self-hosted, team-chat
 
 #### Modules
@@ -984,16 +1076,16 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 19. HKUDS/nanobot
+### 21. HKUDS/nanobot
 
 - URL: https://github.com/HKUDS/nanobot
 - Author: HKUDS
 - Language: Python
-- Stars: 50527
-- Forks: 8795
-- Age days: 305
+- Stars: 50550
+- Forks: 8801
+- Age days: 306
 - Days since push: 0
-- Stars/day: 165.66
+- Stars/day: 165.20
 - Fork ratio: 0.1741
 - Momentum score: 97/100
 - Maturity level: ecosystem leader
@@ -1007,7 +1099,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Your lightweight open-source personal agent.
-- Repository review: Ecosystem Leader project with 165.7 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Ecosystem Leader project with 165.2 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent-framework, ai-agent, ai-agents, chatbot, chatops, discord-bot, llm-agents, llms, local-llm, mcp, model-context-protocol, multi-agent, openai-compatible, openclaw, personal-ai-assistant, python, self-hosted, telegram-bot-ai-assistant, webui, workflow-automation
 
 #### Modules
@@ -1029,17 +1121,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 20. openai/openai-agents-python
+### 22. openai/openai-agents-python
 
 - URL: https://github.com/openai/openai-agents-python
 - Author: openai
 - Language: Python
-- Stars: 31010
-- Forks: 5163
-- Age days: 632
+- Stars: 31043
+- Forks: 5173
+- Age days: 633
 - Days since push: 0
-- Stars/day: 49.07
-- Fork ratio: 0.1665
+- Stars/day: 49.04
+- Fork ratio: 0.1666
 - Momentum score: 97/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -1052,7 +1144,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: A lightweight, powerful framework for multi-agent workflows
-- Repository review: Ecosystem Leader project with 49.1 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Ecosystem Leader project with 49.0 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agents, ai, framework, harness, llm, openai, python
 
 #### Modules
@@ -1074,18 +1166,18 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 21. jnMetaCode/agency-agents-zh
+### 23. jnMetaCode/agency-agents-zh
 
 - URL: https://github.com/jnMetaCode/agency-agents-zh
 - Author: jnMetaCode
 - Language: Shell
-- Stars: 22501
-- Forks: 3597
-- Age days: 272
-- Days since push: 1
-- Stars/day: 82.72
-- Fork ratio: 0.1599
-- Momentum score: 96/100
+- Stars: 22527
+- Forks: 3596
+- Age days: 273
+- Days since push: 2
+- Stars/day: 82.52
+- Fork ratio: 0.1596
+- Momentum score: 95/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
 - Subcategory: Enterprise Workflow
@@ -1097,7 +1189,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。
-- Repository review: Ecosystem Leader project with 82.7 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Ecosystem Leader project with 82.5 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agency-orchestrator, agent-definitions, ai-agents, ai-roles, chinese, claude, claude-code, copilot-agent, cursor-rules, deepseek, hermes-agent, llm, multi-agent, no-code, prompt-engineering, qwen, system-prompt, workbuddy, workflow
 
 #### Modules
@@ -1119,17 +1211,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 22. EKKOLearnAI/ekko-studio
+### 24. EKKOLearnAI/ekko-studio
 
 - URL: https://github.com/EKKOLearnAI/ekko-studio
 - Author: EKKOLearnAI
 - Language: TypeScript
-- Stars: 11854
-- Forks: 1481
-- Age days: 236
+- Stars: 11858
+- Forks: 1480
+- Age days: 237
 - Days since push: 0
-- Stars/day: 50.23
-- Fork ratio: 0.1249
+- Stars/day: 50.03
+- Fork ratio: 0.1248
 - Momentum score: 94/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1142,7 +1234,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
-- Repository review: Established project with 50.2 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Established project with 50.0 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent, ai-agent, chat-ui, coding-agents, dashboard, ekko-studio, hermes, hermes-agent, hermes-studio, hermes-web-ui, llm, multi-agent, multi-model, multi-platform, self-hosted, typescript, vue3, web-ui, workflow-automation
 
 #### Modules
@@ -1164,17 +1256,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 23. alibaba/spring-ai-alibaba
+### 25. alibaba/spring-ai-alibaba
 
 - URL: https://github.com/alibaba/spring-ai-alibaba
 - Author: alibaba
 - Language: Java
-- Stars: 11212
-- Forks: 2486
-- Age days: 815
+- Stars: 11219
+- Forks: 2488
+- Age days: 816
 - Days since push: 0
-- Stars/day: 13.76
-- Fork ratio: 0.2217
+- Stars/day: 13.75
+- Fork ratio: 0.2218
 - Momentum score: 97/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1187,7 +1279,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Agentic AI Framework for Java Developers
-- Repository review: Established project with 13.8 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Established project with 13.7 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agentic, artificial-intelligence, context-engineering, graph, java, multi-agent, reactagent, spring-ai, workflow
 
 #### Modules
@@ -1209,60 +1301,16 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 24. failsafe-security/artex
-
-- URL: https://github.com/failsafe-security/artex
-- Author: failsafe-security
-- Language: Go
-- Stars: 1119
-- Forks: 392
-- Age days: 23
-- Days since push: 2
-- Stars/day: 48.65
-- Fork ratio: 0.3503
-- Momentum score: 94/100
-- Maturity level: scaling
-- Function category: AI Agent Framework
-- Subcategory: Enterprise Workflow
-- Relevance score: 39
-- Commerce score: 3/15
-- Enterprise score: 9/15
-- Strategic score: 71/100
-- Recommended action: prototype pattern
-- Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
-- Risk flags: docs need review
-- Description: Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.
-- Repository review: Scaling project with 48.7 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
-- Topics: ai-penetration-testing, ai-security, api-security, appsec, autonomous-agent, cybersecurity, devsecops, ethical-hacking, mcp, multi-agent, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, security, security-automation, security-testing, security-tools
-
-#### Modules
-
-- Agent runtime
-- Workflow orchestration
-- Tool integration
-
-#### Application Scenarios
-
-- Build task-oriented AI agents with tool use and planning.
-
-#### Leap Agent Commerce OS Learning
-
-Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
-
-#### Leap Agentic Enterprise OS Learning
-
-Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
-
-### 25. langchain-ai/langchain
+### 26. langchain-ai/langchain
 
 - URL: https://github.com/langchain-ai/langchain
 - Author: langchain-ai
 - Language: Python
-- Stars: 150347
-- Forks: 25229
-- Age days: 1508
+- Stars: 150392
+- Forks: 25236
+- Age days: 1509
 - Days since push: 0
-- Stars/day: 99.70
+- Stars/day: 99.66
 - Fork ratio: 0.1678
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
@@ -1301,17 +1349,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 26. zhayujie/CowAgent
+### 27. zhayujie/CowAgent
 
 - URL: https://github.com/zhayujie/CowAgent
 - Author: zhayujie
 - Language: Python
-- Stars: 48201
-- Forks: 10461
-- Age days: 1579
+- Stars: 48225
+- Forks: 10460
+- Age days: 1580
 - Days since push: 0
-- Stars/day: 30.53
-- Fork ratio: 0.2170
+- Stars/day: 30.52
+- Fork ratio: 0.2169
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -1348,17 +1396,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 27. langchain-ai/langgraph
+### 28. langchain-ai/langgraph
 
 - URL: https://github.com/langchain-ai/langgraph
 - Author: langchain-ai
 - Language: Python
-- Stars: 45770
-- Forks: 7929
-- Age days: 1212
+- Stars: 45829
+- Forks: 7942
+- Age days: 1213
 - Days since push: 0
-- Stars/day: 37.76
-- Fork ratio: 0.1732
+- Stars/day: 37.78
+- Fork ratio: 0.1733
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
 - Function category: Agentic Enterprise
@@ -1396,17 +1444,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 28. langfuse/langfuse
+### 29. langfuse/langfuse
 
 - URL: https://github.com/langfuse/langfuse
 - Author: langfuse
 - Language: TypeScript
-- Stars: 38171
-- Forks: 4370
-- Age days: 1295
+- Stars: 38219
+- Forks: 4384
+- Age days: 1296
 - Days since push: 0
-- Stars/day: 29.48
-- Fork ratio: 0.1145
+- Stars/day: 29.49
+- Fork ratio: 0.1147
 - Momentum score: 91/100
 - Maturity level: ecosystem leader
 - Function category: AI Infrastructure
@@ -1442,16 +1490,16 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 29. labring/FastGPT
+### 30. labring/FastGPT
 
 - URL: https://github.com/labring/FastGPT
 - Author: labring
 - Language: TypeScript
-- Stars: 30138
+- Stars: 30144
 - Forks: 7388
-- Age days: 1379
+- Age days: 1380
 - Days since push: 0
-- Stars/day: 21.85
+- Stars/day: 21.84
 - Fork ratio: 0.2451
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
@@ -1465,7 +1513,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap
 - Description: FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.
-- Repository review: Ecosystem Leader project with 21.9 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Ecosystem Leader project with 21.8 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent, claude, deepseek, llm, mcp, nextjs, openai, qwen, rag, workflow
 
 #### Modules
@@ -1490,17 +1538,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 30. activepieces/activepieces
+### 31. activepieces/activepieces
 
 - URL: https://github.com/activepieces/activepieces
 - Author: activepieces
 - Language: TypeScript
-- Stars: 25857
-- Forks: 4574
-- Age days: 1461
+- Stars: 25874
+- Forks: 4585
+- Age days: 1462
 - Days since push: 0
 - Stars/day: 17.70
-- Fork ratio: 0.1769
+- Fork ratio: 0.1772
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -1535,16 +1583,16 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 31. kortix-ai/CompanyOS
+### 32. kortix-ai/CompanyOS
 
 - URL: https://github.com/kortix-ai/CompanyOS
 - Author: kortix-ai
 - Language: TypeScript
-- Stars: 20851
-- Forks: 3484
-- Age days: 789
+- Stars: 20859
+- Forks: 3486
+- Age days: 790
 - Days since push: 0
-- Stars/day: 26.43
+- Stars/day: 26.40
 - Fork ratio: 0.1671
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
@@ -1580,17 +1628,64 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 32. HarnessMD/munder-difflin
+### 33. aden-hive/hive
+
+- URL: https://github.com/aden-hive/hive
+- Author: aden-hive
+- Language: Python
+- Stars: 11203
+- Forks: 5629
+- Age days: 326
+- Days since push: 0
+- Stars/day: 34.37
+- Fork ratio: 0.5025
+- Momentum score: 95/100
+- Maturity level: ecosystem leader
+- Function category: AI Agent Framework
+- Subcategory: Enterprise Workflow
+- Relevance score: 39
+- Commerce score: 6/15
+- Enterprise score: 3/15
+- Strategic score: 69/100
+- Recommended action: prototype pattern
+- Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
+- Risk flags: docs need review, enterprise control gap, quality gate unclear
+- Description: Multi-Agent Harness for Production AI
+- Repository review: Ecosystem Leader project with 34.4 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Topics: agent, agent-framework, agent-skills, anthropic, automation, autonomous-agents, claude, harness, harness-engineering, human-in-the-loop, openai, python, self-hosted, self-improving
+
+#### Modules
+
+- Agent runtime
+- Workflow orchestration
+- Tool integration
+- Product intelligence
+- Recommendation engine
+
+#### Application Scenarios
+
+- Build task-oriented AI agents with tool use and planning.
+- Improve AI shopping discovery, product comparison, and conversion assistance.
+
+#### Leap Agent Commerce OS Learning
+
+Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
+
+#### Leap Agentic Enterprise OS Learning
+
+Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
+
+### 34. HarnessMD/munder-difflin
 
 - URL: https://github.com/HarnessMD/munder-difflin
 - Author: HarnessMD
 - Language: JavaScript
-- Stars: 10396
-- Forks: 1473
-- Age days: 186
+- Stars: 10428
+- Forks: 1482
+- Age days: 187
 - Days since push: 0
-- Stars/day: 55.89
-- Fork ratio: 0.1417
+- Stars/day: 55.76
+- Fork ratio: 0.1421
 - Momentum score: 94/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1603,7 +1698,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents
-- Repository review: Established project with 55.9 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Established project with 55.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: agent-harness, agent-orchestration, agent-team, agentic-ai, ai-agent, ai-agents, ai-assistant, ai-tools, autonomous-agents, claude-code, claude-cowork, codex, desktop-app, gemini-cli, grok, grok-bot-alternative, local-first, multi-agent, opencode, self-hosted
 
 #### Modules
@@ -1624,18 +1719,18 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 33. n8n-io/self-hosted-ai-starter-kit
+### 35. n8n-io/self-hosted-ai-starter-kit
 
 - URL: https://github.com/n8n-io/self-hosted-ai-starter-kit
 - Author: n8n-io
 - Language: Unknown
-- Stars: 15420
+- Stars: 15422
 - Forks: 3814
-- Age days: 1014
-- Days since push: 0
-- Stars/day: 15.21
+- Age days: 1015
+- Days since push: 1
+- Stars/day: 15.19
 - Fork ratio: 0.2473
-- Momentum score: 95/100
+- Momentum score: 94/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
 - Subcategory: Enterprise Workflow
@@ -1647,7 +1742,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: enterprise control gap, quality gate unclear
 - Description: The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.
-- Repository review: Ecosystem Leader project with 15.2 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Ecosystem Leader project with 15.2 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: ai, ai-agents, low-code, self-hosted, starter-kit
 
 #### Modules
@@ -1669,76 +1764,30 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 34. Cygnux-Labs/Tracekit
-
-- URL: https://github.com/Cygnux-Labs/Tracekit
-- Author: Cygnux-Labs
-- Language: Python
-- Stars: 1023
-- Forks: 161
-- Age days: 68
-- Days since push: 0
-- Stars/day: 15.04
-- Fork ratio: 0.1574
-- Momentum score: 94/100
-- Maturity level: scaling
-- Function category: AI Agent Framework
-- Subcategory: Evaluation / Observability
-- Relevance score: 29
-- Commerce score: 6/15
-- Enterprise score: 9/15
-- Strategic score: 67/100
-- Recommended action: prototype pattern
-- Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
-- Risk flags: docs need review
-- Description: Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents.
-- Repository review: Scaling project with 15.0 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
-- Topics: agent-security, ai-agents, ai-safety, audit-log, audit-trail, certificate-transparency, claude-code, guardrails, langchain, langgraph, llm, llm-security, mcp, observability, openai-agents, provenance, python, tamper-evident, transparency-log, typescript
-
-#### Modules
-
-- Agent runtime
-- Workflow orchestration
-- Tool integration
-- Evaluation harness
-- Telemetry
-
-#### Application Scenarios
-
-- Build task-oriented AI agents with tool use and planning.
-
-#### Leap Agent Commerce OS Learning
-
-Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
-
-#### Leap Agentic Enterprise OS Learning
-
-Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
-
-### 35. cloveric/tarobird
+### 36. cloveric/tarobird
 
 - URL: https://github.com/cloveric/tarobird
 - Author: cloveric
 - Language: TypeScript
-- Stars: 391
-- Forks: 61
-- Age days: 28
+- Stars: 413
+- Forks: 62
+- Age days: 29
 - Days since push: 0
-- Stars/day: 13.96
-- Fork ratio: 0.1560
+- Stars/day: 14.24
+- Fork ratio: 0.1501
 - Momentum score: 95/100
 - Maturity level: emerging
 - Function category: AI Agent Framework
 - Subcategory: Enterprise Workflow
-- Relevance score: 42
+- Relevance score: 43
 - Commerce score: 6/15
 - Enterprise score: 3/15
-- Strategic score: 65/100
+- Strategic score: 66/100
 - Recommended action: prototype pattern
 - Next action: Extract the reusable architecture pattern and create a small Leap OS prototype brief.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.
-- Repository review: Emerging project with 14.0 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
+- Repository review: Emerging project with 14.2 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.
 - Topics: ade, agent-orchestration, agentic-development-environment, ai-agents, ai-assistant, antigravity, claude-code, codex, codex-cli, deepseek, desktop-app, electron, instant-messaging, kimi-code, mobile-app, multi-agent, remote-access, self-hosted, workflow-automation
 
 #### Modules
@@ -1760,17 +1809,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 36. LibreChat-AI/LibreChat
+### 37. LibreChat-AI/LibreChat
 
 - URL: https://github.com/LibreChat-AI/LibreChat
 - Author: LibreChat-AI
 - Language: TypeScript
-- Stars: 47794
-- Forks: 9865
-- Age days: 1390
+- Stars: 47839
+- Forks: 9870
+- Age days: 1391
 - Days since push: 0
-- Stars/day: 34.38
-- Fork ratio: 0.2064
+- Stars/day: 34.39
+- Fork ratio: 0.2063
 - Momentum score: 95/100
 - Maturity level: ecosystem leader
 - Function category: AI Agent Framework
@@ -1807,17 +1856,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 37. Tencent/WeKnora
+### 38. Tencent/WeKnora
 
 - URL: https://github.com/Tencent/WeKnora
 - Author: Tencent
 - Language: Go
-- Stars: 38766
-- Forks: 5492
-- Age days: 499
+- Stars: 38859
+- Forks: 5503
+- Age days: 500
 - Days since push: 0
-- Stars/day: 77.69
-- Fork ratio: 0.1417
+- Stars/day: 77.72
+- Fork ratio: 0.1416
 - Momentum score: 94/100
 - Maturity level: ecosystem leader
 - Function category: AI Infrastructure
@@ -1854,17 +1903,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 38. OpenByteInc/QuantDinger
+### 39. OpenByteInc/QuantDinger
 
 - URL: https://github.com/OpenByteInc/QuantDinger
 - Author: OpenByteInc
 - Language: Python
-- Stars: 14178
-- Forks: 2891
-- Age days: 340
+- Stars: 14209
+- Forks: 2907
+- Age days: 341
 - Days since push: 0
-- Stars/day: 41.70
-- Fork ratio: 0.2039
+- Stars/day: 41.67
+- Fork ratio: 0.2046
 - Momentum score: 95/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1898,17 +1947,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 39. MervinPraison/PraisonAI
+### 40. MervinPraison/PraisonAI
 
 - URL: https://github.com/MervinPraison/PraisonAI
 - Author: MervinPraison
 - Language: Python
-- Stars: 9849
-- Forks: 1635
-- Age days: 989
+- Stars: 9858
+- Forks: 1639
+- Age days: 990
 - Days since push: 0
 - Stars/day: 9.96
-- Fork ratio: 0.1660
+- Fork ratio: 0.1663
 - Momentum score: 94/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1942,17 +1991,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 40. Devin-AXIS/iPolloWork
+### 41. Devin-AXIS/iPolloWork
 
 - URL: https://github.com/Devin-AXIS/iPolloWork
 - Author: Devin-AXIS
 - Language: TypeScript
-- Stars: 7558
-- Forks: 1134
-- Age days: 465
+- Stars: 7563
+- Forks: 1135
+- Age days: 466
 - Days since push: 0
-- Stars/day: 16.25
-- Fork ratio: 0.1500
+- Stars/day: 16.23
+- Fork ratio: 0.1501
 - Momentum score: 95/100
 - Maturity level: established
 - Function category: AI Agent Framework
@@ -1965,7 +2014,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: enterprise control gap, quality gate unclear
 - Description: An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.
-- Repository review: Established project with 16.3 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Established project with 16.2 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: agent-collaboration, agent-skills, ai-agents, ai-work, claude-code, codex, codex-plugin, deepseek-harness, dsh-plugin, enterprise-agent-workspace, hermes-agent, ipollowork-plugin, ipollowork-skill, multi-agent-workspace, opencode, opencode-plugin, self-evolving-ai, visual-editor
 
 #### Modules
@@ -1987,17 +2036,17 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 41. future-agi/future-agi
+### 42. future-agi/future-agi
 
 - URL: https://github.com/future-agi/future-agi
 - Author: future-agi
 - Language: Python
-- Stars: 2309
-- Forks: 728
-- Age days: 224
+- Stars: 2313
+- Forks: 731
+- Age days: 225
 - Days since push: 0
-- Stars/day: 10.31
-- Fork ratio: 0.3153
+- Stars/day: 10.28
+- Fork ratio: 0.3160
 - Momentum score: 95/100
 - Maturity level: scaling
 - Function category: AI Infrastructure
@@ -2034,65 +2083,18 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 42. PrestaShopCorp/PrestaShop-Upgrade-Toolbox
-
-- URL: https://github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox
-- Author: PrestaShopCorp
-- Language: Python
-- Stars: 14
-- Forks: 4
-- Age days: 2
-- Days since push: 2
-- Stars/day: 7.00
-- Fork ratio: 0.2857
-- Momentum score: 80/100
-- Maturity level: emerging
-- Function category: AI Commerce
-- Subcategory: Commerce Agent
-- Relevance score: 29
-- Commerce score: 9/15
-- Enterprise score: 6/15
-- Strategic score: 63/100
-- Recommended action: clone and test
-- Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
-- Risk flags: docs need review, quality gate unclear
-- Description: AI agent skills that migrate a legacy PrestaShop 1.6 / 1.7 shop onto PrestaShop 9 - audit, data, modules, theme, integrity checks and cutover, each phase proven by deterministic controls. For Claude Code, Cursor, Codex and Gemini CLI. Read-only towards production.
-- Repository review: Emerging project with 7.0 stars/day, actively maintained, and 80/100 momentum. Review first for reusable modules if action is 'clone and test'.
-- Topics: agent-skills, ai-agents, claude-code, claude-code-plugin, codex, cursor, ecommerce, gemini-cli, migration, php, prestashop, prestashop-9, prestashop-migration, upgrade
-
-#### Modules
-
-- Agent runtime
-- Workflow orchestration
-- Tool integration
-- Product intelligence
-- Recommendation engine
-
-#### Application Scenarios
-
-- Build task-oriented AI agents with tool use and planning.
-- Improve AI shopping discovery, product comparison, and conversion assistance.
-
-#### Leap Agent Commerce OS Learning
-
-Useful for Leap Agent Commerce OS as a reference for product discovery, shopping copilots, merchant automation, or conversion-oriented agent workflows.
-
-#### Leap Agentic Enterprise OS Learning
-
-Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
-
 ### 43. recommenders-team/recommenders
 
 - URL: https://github.com/recommenders-team/recommenders
 - Author: recommenders-team
 - Language: Python
-- Stars: 22026
+- Stars: 22025
 - Forks: 3336
-- Age days: 2997
-- Days since push: 3
+- Age days: 2998
+- Days since push: 0
 - Stars/day: 7.35
 - Fork ratio: 0.1515
-- Momentum score: 79/100
+- Momentum score: 82/100
 - Maturity level: ecosystem leader
 - Function category: AI Commerce
 - Subcategory: Product Intelligence
@@ -2104,7 +2106,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: Best Practices on Recommendation Systems
-- Repository review: Ecosystem Leader project with 7.3 stars/day, actively maintained, and 79/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Ecosystem Leader project with 7.3 stars/day, actively maintained, and 82/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: ai, artificial-intelligence, data-science, deep-learning, jupyter-notebook, kubernetes, machine-learning, operationalization, python, ranking, rating, recommendation, recommendation-algorithm, recommendation-engine, recommendation-system, recommender, tutorial
 
 #### Modules
@@ -2132,11 +2134,11 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Language: Python
 - Stars: 520
 - Forks: 117
-- Age days: 31
-- Days since push: 0
-- Stars/day: 16.77
+- Age days: 32
+- Days since push: 1
+- Stars/day: 16.25
 - Fork ratio: 0.2250
-- Momentum score: 94/100
+- Momentum score: 93/100
 - Maturity level: emerging
 - Function category: AI Commerce
 - Subcategory: Commerce Agent
@@ -2148,7 +2150,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: docs need review, quality gate unclear
 - Description: Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline
-- Repository review: Emerging project with 16.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Emerging project with 16.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: agent-md, agent-skills, claude-code, claude-plugin, claude-skills, compliance, copilot-instructions, cursor-rules, data-protection, ecommerce, legal-tech, pdpl, privacy, skills, vibe-coding, vietnam, vietnam-law
 
 #### Modules
@@ -2173,60 +2175,16 @@ Useful for Leap Agent Commerce OS as a reference for product discovery, shopping
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 45. eduwxyz/tucano
-
-- URL: https://github.com/eduwxyz/tucano
-- Author: eduwxyz
-- Language: TypeScript
-- Stars: 511
-- Forks: 97
-- Age days: 36
-- Days since push: 0
-- Stars/day: 14.19
-- Fork ratio: 0.1898
-- Momentum score: 94/100
-- Maturity level: emerging
-- Function category: AI Agent Framework
-- Subcategory: Agent Runtime
-- Relevance score: 34
-- Commerce score: 6/15
-- Enterprise score: 3/15
-- Strategic score: 58/100
-- Recommended action: clone and test
-- Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
-- Risk flags: docs need review, enterprise control gap, quality gate unclear
-- Description: Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.
-- Repository review: Emerging project with 14.2 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
-- Topics: agent-team, agentic-ai, ai-agents, ai-assistant, claude-code, codex, cursor, electron, grok, grok-bot-alternative, linux, local-first, macos, mcp, multi-agent, openclaw-alternative, opencode, windows
-
-#### Modules
-
-- Agent runtime
-- Workflow orchestration
-- Tool integration
-
-#### Application Scenarios
-
-- Build task-oriented AI agents with tool use and planning.
-
-#### Leap Agent Commerce OS Learning
-
-Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
-
-#### Leap Agentic Enterprise OS Learning
-
-Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
-
-### 46. HKUDS/Vibe-Trading
+### 45. HKUDS/Vibe-Trading
 
 - URL: https://github.com/HKUDS/Vibe-Trading
 - Author: HKUDS
 - Language: Python
-- Stars: 39564
-- Forks: 6433
-- Age days: 246
+- Stars: 39619
+- Forks: 6443
+- Age days: 247
 - Days since push: 0
-- Stars/day: 160.83
+- Stars/day: 160.40
 - Fork ratio: 0.1626
 - Momentum score: 94/100
 - Maturity level: ecosystem leader
@@ -2240,7 +2198,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: docs need review, enterprise control gap
 - Description: "Vibe-Trading: Your Personal Trading Agent"
-- Repository review: Ecosystem Leader project with 160.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Ecosystem Leader project with 160.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: ai-agent, algorithmic-trading, backtesting, fintech, llm, mcp, multi-agent, python, quantitative-finance, trading
 
 #### Modules
@@ -2261,31 +2219,31 @@ Review for reusable agent runtime, retrieval, or evaluation patterns that can st
 
 Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
 
-### 47. awslabs/aidlc-workflows
+### 46. NanmiCoder/cc-haha
 
-- URL: https://github.com/awslabs/aidlc-workflows
-- Author: awslabs
+- URL: https://github.com/NanmiCoder/cc-haha
+- Author: NanmiCoder
 - Language: TypeScript
-- Stars: 6398
-- Forks: 1148
-- Age days: 385
+- Stars: 15721
+- Forks: 8613
+- Age days: 248
 - Days since push: 0
-- Stars/day: 16.62
-- Fork ratio: 0.1794
+- Stars/day: 63.39
+- Fork ratio: 0.5479
 - Momentum score: 94/100
-- Maturity level: established
+- Maturity level: ecosystem leader
 - Function category: AI Agent Framework
-- Subcategory: Enterprise Workflow
-- Relevance score: 33
+- Subcategory: Agent Runtime
+- Relevance score: 39
 - Commerce score: 3/15
-- Enterprise score: 3/15
+- Enterprise score: 0/15
 - Strategic score: 57/100
 - Recommended action: clone and test
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
-- Description: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
-- Repository review: Established project with 16.6 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
-- Topics: N/A
+- Description: 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.
+- Repository review: Ecosystem Leader project with 63.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Topics: agent, ai, ai-agent, anthropic, claude, claude-code, coding-agent, computer-use, desktop-app, electron, llm, mcp, react, typescript
 
 #### Modules
 
@@ -2296,7 +2254,50 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 #### Application Scenarios
 
 - Build task-oriented AI agents with tool use and planning.
-- Automate enterprise workflows and internal knowledge operations.
+
+#### Leap Agent Commerce OS Learning
+
+Review for reusable agent runtime, retrieval, or evaluation patterns that can strengthen commerce agents.
+
+#### Leap Agentic Enterprise OS Learning
+
+Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, enterprise copilots, knowledge automation, permissions, and operational governance.
+
+### 47. Nasiko-Labs/nasiko
+
+- URL: https://github.com/Nasiko-Labs/nasiko
+- Author: Nasiko-Labs
+- Language: Rust
+- Stars: 11911
+- Forks: 3232
+- Age days: 295
+- Days since push: 0
+- Stars/day: 40.38
+- Fork ratio: 0.2713
+- Momentum score: 94/100
+- Maturity level: ecosystem leader
+- Function category: AI Agent Framework
+- Subcategory: Agent Runtime
+- Relevance score: 39
+- Commerce score: 3/15
+- Enterprise score: 0/15
+- Strategic score: 57/100
+- Recommended action: clone and test
+- Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
+- Risk flags: docs need review, quality gate unclear
+- Description: The Open Runtime for AI Agents
+- Repository review: Ecosystem Leader project with 40.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Topics: agent-security, ai, ai-agents, cli, hacktoberfest, llms, mcp-gateway, multi-agent, rust, tokenomics, tokenops
+
+#### Modules
+
+- Agent runtime
+- Workflow orchestration
+- Tool integration
+
+#### Application Scenarios
+
+- Build task-oriented AI agents with tool use and planning.
 
 #### Leap Agent Commerce OS Learning
 
@@ -2311,14 +2312,14 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide
 - Author: gutrfgtd-cyber
 - Language: Unknown
-- Stars: 14
+- Stars: 23
 - Forks: 0
 - Age days: 1
-- Days since push: 0
-- Stars/day: 14.00
+- Days since push: 1
+- Stars/day: 23.00
 - Fork ratio: 0.0000
-- Momentum score: 78/100
-- Maturity level: emerging
+- Momentum score: 77/100
+- Maturity level: scaling
 - Function category: AI Commerce
 - Subcategory: Commerce Agent
 - Relevance score: 28
@@ -2329,7 +2330,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: license unknown, docs need review, enterprise control gap, quality gate unclear
 - Description: 从 OpenAI Dots 到 Amazon Ergo，AI Agent 正在改变任务执行方式。对于独立站卖家来说，真正有价值的不是让 AI 生成更多文字，而是把选品、内容、广告分析和日常运营串联起来
-- Repository review: Emerging project with 14.0 stars/day, actively maintained, and 78/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Scaling project with 23.0 stars/day, actively maintained, and 77/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: agent, ai, api, coregold, openai
 
 #### Modules
@@ -2358,12 +2359,12 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/amitshekhariitbhu/ai-engineering-course
 - Author: amitshekhariitbhu
 - Language: Markdown
-- Stars: 812
-- Forks: 165
-- Age days: 71
+- Stars: 815
+- Forks: 167
+- Age days: 72
 - Days since push: 0
-- Stars/day: 11.44
-- Fork ratio: 0.2032
+- Stars/day: 11.32
+- Fork ratio: 0.2049
 - Momentum score: 94/100
 - Maturity level: emerging
 - Function category: AI Infrastructure
@@ -2376,7 +2377,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Run locally, document setup friction, core modules, integration surface, and operational risks.
 - Risk flags: docs need review, enterprise control gap
 - Description: AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.
-- Repository review: Emerging project with 11.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
+- Repository review: Emerging project with 11.3 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.
 - Topics: ai-course, ai-engineering, ai-engineering-course, ai-engineering-curriculum, large-language-models
 
 #### Modules
@@ -2405,13 +2406,13 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - URL: https://github.com/zarockfat/zgg-find-ecommerce-skills
 - Author: zarockfat
 - Language: HTML
-- Stars: 222
-- Forks: 60
-- Age days: 19
-- Days since push: 13
-- Stars/day: 11.68
-- Fork ratio: 0.2703
-- Momentum score: 78/100
+- Stars: 230
+- Forks: 62
+- Age days: 20
+- Days since push: 14
+- Stars/day: 11.50
+- Fork ratio: 0.2696
+- Momentum score: 77/100
 - Maturity level: emerging
 - Function category: AI Commerce
 - Subcategory: Commerce Agent
@@ -2423,7 +2424,7 @@ Useful for Leap Agentic Enterprise OS as a pattern for workflow orchestration, e
 - Next action: Review docs for API shape, deployment model, license, and reusable design ideas.
 - Risk flags: docs need review, enterprise control gap, quality gate unclear
 - Description: 张滚滚的电商 AI Skill 导航：按平台与需求发现开源技能，包含中文目录、可安装导航 Skill 和可视化网页。
-- Repository review: Emerging project with 11.7 stars/day, recently active, and 78/100 momentum. Review first for reusable modules if action is 'read docs'.
+- Repository review: Emerging project with 11.5 stars/day, recently active, and 77/100 momentum. Review first for reusable modules if action is 'read docs'.
 - Topics: N/A
 
 #### Modules

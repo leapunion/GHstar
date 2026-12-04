@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-03",
+  "report_date": "2026-12-04",
   "repo_count": 50,
   "active_7_days": 49,
   "active_30_days": 50,
@@ -12,52 +12,53 @@
   "subcategory_distribution": {
     "Enterprise Workflow": 26,
     "Knowledge / RAG": 10,
-    "Agent Runtime": 4,
+    "Agent Runtime": 5,
     "Commerce Agent": 4,
-    "Evaluation / Observability": 4,
+    "Evaluation / Observability": 3,
     "Product Intelligence": 2
   },
   "language_distribution": {
-    "Python": 24,
-    "TypeScript": 15,
+    "Python": 25,
+    "TypeScript": 14,
     "Java": 3,
-    "Go": 2,
     "Unknown": 2,
+    "Go": 1,
     "HTML": 1,
     "JavaScript": 1,
     "Markdown": 1,
+    "Rust": 1,
     "Shell": 1
   },
   "maturity_distribution": {
-    "ecosystem leader": 25,
+    "ecosystem leader": 28,
     "established": 13,
-    "emerging": 7,
-    "scaling": 5
+    "scaling": 5,
+    "emerging": 4
   },
   "action_distribution": {
-    "prototype pattern": 23,
-    "clone and test": 14,
+    "prototype pattern": 24,
+    "clone and test": 13,
     "strategic watch": 12,
     "read docs": 1
   },
   "watchlist_flags": {
     "docs need review": 43,
-    "enterprise control gap": 39,
-    "quality gate unclear": 34,
+    "enterprise control gap": 41,
+    "quality gate unclear": 36,
     "license unknown": 1
   },
   "top_momentum": [
     {
       "full_name": "ascending-llc/jarvis-registry",
       "momentum_score": 99,
-      "stars_per_day": 10.05,
+      "stars_per_day": 10.09,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "rocketride-org/rocketride-server",
       "momentum_score": 99,
-      "stars_per_day": 67.6,
+      "stars_per_day": 67.34,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
@@ -78,47 +79,55 @@
     {
       "full_name": "paperclipai/paperclip",
       "momentum_score": 98,
-      "stars_per_day": 431.74,
+      "stars_per_day": 431.41,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "langgenius/dify",
       "momentum_score": 97,
-      "stars_per_day": 121.99,
+      "stars_per_day": 121.94,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "bytedance/deer-flow",
       "momentum_score": 97,
-      "stars_per_day": 149.74,
+      "stars_per_day": 149.54,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "HKUDS/nanobot",
       "momentum_score": 97,
-      "stars_per_day": 165.66,
+      "stars_per_day": 165.2,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "openai/openai-agents-python",
       "momentum_score": 97,
-      "stars_per_day": 49.07,
+      "stars_per_day": 49.04,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "alibaba/spring-ai-alibaba",
       "momentum_score": 97,
-      "stars_per_day": 13.76,
+      "stars_per_day": 13.75,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     }
   ],
   "history": [
+    {
+      "report_date": "2026-12-04",
+      "repo_count": 50,
+      "markdown_path": "reports/2026-12-04.md",
+      "html_path": "public/report.html",
+      "json_path": "public/data/latest.json",
+      "generated_at": "2026-12-04T21:28:59.865770+00:00"
+    },
     {
       "report_date": "2026-12-03",
       "repo_count": 50,
@@ -350,14 +359,6 @@
       "html_path": "public/report.html",
       "json_path": "public/data/latest.json",
       "generated_at": "2026-11-02T22:18:24.754103+00:00"
-    },
-    {
-      "report_date": "2026-11-01",
-      "repo_count": 50,
-      "markdown_path": "reports/2026-11-01.md",
-      "html_path": "public/report.html",
-      "json_path": "public/data/latest.json",
-      "generated_at": "2026-11-01T18:25:08.108997+00:00"
     }
   ]
 }
