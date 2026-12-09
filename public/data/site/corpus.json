@@ -6,8 +6,8 @@
     "url": "https://github.com/ascending-llc/jarvis-registry",
     "description": "Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with built-in identity, access control, and full observability.",
     "language": "Python",
-    "stars": 4351,
-    "forks": 666,
+    "stars": 4368,
+    "forks": 669,
     "topics": [
       "agent",
       "agent-gateway",
@@ -17,7 +17,7 @@
       "orchestration"
     ],
     "created_at": "2025-10-04T01:52:24Z",
-    "pushed_at": "2026-12-07T19:25:27Z",
+    "pushed_at": "2026-12-08T14:47:09Z",
     "category": "Agentic Enterprise",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -40,12 +40,12 @@
     "enterprise_score": 12,
     "strategic_score": 97,
     "action_level": "strategic watch",
-    "stars_per_day": 10.12,
+    "stars_per_day": 10.13,
     "momentum_score": 98,
     "maturity_level": "scaling",
     "repository_review": "Scaling project with 10.1 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-07-25",
@@ -491,6 +491,11 @@
         "date": "2026-12-08",
         "stars": 4351,
         "momentum_score": 98
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 4368,
+        "momentum_score": 98
       }
     ]
   },
@@ -501,8 +506,8 @@
     "url": "https://github.com/deepset-ai/haystack",
     "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
     "language": "Python",
-    "stars": 27182,
-    "forks": 3549,
+    "stars": 27189,
+    "forks": 3557,
     "topics": [
       "agent-framework",
       "agentic-ai",
@@ -526,7 +531,7 @@
       "semantic-search"
     ],
     "created_at": "2019-11-14T09:05:28Z",
-    "pushed_at": "2026-12-08T02:11:46Z",
+    "pushed_at": "2026-12-08T23:05:44Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 59,
@@ -552,11 +557,11 @@
     "strategic_score": 95,
     "action_level": "strategic watch",
     "stars_per_day": 10.53,
-    "momentum_score": 98,
+    "momentum_score": 97,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 10.5 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 10.5 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -1487,6 +1492,11 @@
         "date": "2026-12-08",
         "stars": 27182,
         "momentum_score": 98
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 27189,
+        "momentum_score": 97
       }
     ]
   },
@@ -1497,8 +1507,8 @@
     "url": "https://github.com/rocketride-org/rocketride-server",
     "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
     "language": "Python",
-    "stars": 19904,
-    "forks": 8600,
+    "stars": 19901,
+    "forks": 8595,
     "topics": [
       "agent-framework",
       "agent-harness",
@@ -1522,7 +1532,7 @@
       "workflow-engine"
     ],
     "created_at": "2026-02-11T17:02:53Z",
-    "pushed_at": "2026-12-08T02:56:03Z",
+    "pushed_at": "2026-12-08T23:58:41Z",
     "category": "Agentic Enterprise",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -1546,12 +1556,12 @@
     "enterprise_score": 9,
     "strategic_score": 91,
     "action_level": "strategic watch",
-    "stars_per_day": 66.35,
-    "momentum_score": 99,
+    "stars_per_day": 66.12,
+    "momentum_score": 98,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 66.3 stars/day, actively maintained, and 99/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 66.1 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-07-20",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-07-20",
@@ -2187,6 +2197,11 @@
         "date": "2026-12-08",
         "stars": 19904,
         "momentum_score": 99
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 19901,
+        "momentum_score": 98
       }
     ]
   },
@@ -2197,8 +2212,8 @@
     "url": "https://github.com/dataelement/bisheng",
     "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
     "language": "Python",
-    "stars": 12551,
-    "forks": 2084,
+    "stars": 12560,
+    "forks": 2086,
     "topics": [
       "agent",
       "ai",
@@ -2221,7 +2236,7 @@
       "workflow"
     ],
     "created_at": "2023-08-28T10:00:24Z",
-    "pushed_at": "2026-12-07T19:39:30Z",
+    "pushed_at": "2026-12-08T16:05:52Z",
     "category": "Agentic Enterprise",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -2250,7 +2265,7 @@
     "maturity_level": "established",
     "repository_review": "Established project with 10.5 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -3186,6 +3201,11 @@
         "date": "2026-12-08",
         "stars": 12551,
         "momentum_score": 98
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 12560,
+        "momentum_score": 98
       }
     ]
   },
@@ -3635,8 +3655,8 @@
     "url": "https://github.com/langgenius/dify",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
     "language": "Python",
-    "stars": 162603,
-    "forks": 25705,
+    "stars": 162672,
+    "forks": 25719,
     "topics": [
       "agent",
       "agentic-ai",
@@ -3659,7 +3679,7 @@
       "workflow"
     ],
     "created_at": "2023-04-12T07:40:24Z",
-    "pushed_at": "2026-12-08T02:47:58Z",
+    "pushed_at": "2026-12-08T23:41:30Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -3685,12 +3705,12 @@
     "enterprise_score": 9,
     "strategic_score": 87,
     "action_level": "strategic watch",
-    "stars_per_day": 121.71,
-    "momentum_score": 97,
+    "stars_per_day": 121.67,
+    "momentum_score": 96,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 121.7 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 121.7 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -4636,6 +4656,11 @@
         "date": "2026-12-08",
         "stars": 162603,
         "momentum_score": 97
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 162672,
+        "momentum_score": 96
       }
     ]
   },
@@ -5182,8 +5207,8 @@
     "url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
     "language": "TypeScript",
-    "stars": 120279,
-    "forks": 20066,
+    "stars": 120498,
+    "forks": 20119,
     "topics": [
       "acpx",
       "agent-orchestration",
@@ -5207,7 +5232,7 @@
       "workflow-automation"
     ],
     "created_at": "2026-03-02T15:01:51Z",
-    "pushed_at": "2026-12-08T02:53:33Z",
+    "pushed_at": "2026-12-08T23:54:35Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -5228,12 +5253,12 @@
     "enterprise_score": 9,
     "strategic_score": 85,
     "action_level": "strategic watch",
-    "stars_per_day": 428.04,
-    "momentum_score": 98,
+    "stars_per_day": 427.3,
+    "momentum_score": 97,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 428.0 stars/day, actively maintained, and 98/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 427.3 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-10-12",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-10-12",
@@ -5504,6 +5529,11 @@
         "date": "2026-12-08",
         "stars": 120279,
         "momentum_score": 98
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 120498,
+        "momentum_score": 97
       }
     ]
   },
@@ -5514,8 +5544,8 @@
     "url": "https://github.com/bytedance/deer-flow",
     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
     "language": "Python",
-    "stars": 86240,
-    "forks": 12200,
+    "stars": 86269,
+    "forks": 12206,
     "topics": [
       "agent",
       "agentic",
@@ -5537,7 +5567,7 @@
       "typescript"
     ],
     "created_at": "2025-05-07T02:50:19Z",
-    "pushed_at": "2026-12-08T01:42:20Z",
+    "pushed_at": "2026-12-08T14:06:59Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -5562,12 +5592,12 @@
     "enterprise_score": 9,
     "strategic_score": 85,
     "action_level": "strategic watch",
-    "stars_per_day": 148.69,
-    "momentum_score": 97,
+    "stars_per_day": 148.48,
+    "momentum_score": 96,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 148.7 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 148.5 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -6513,6 +6543,11 @@
         "date": "2026-12-08",
         "stars": 86240,
         "momentum_score": 97
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 86269,
+        "momentum_score": 96
       }
     ]
   },
@@ -6523,8 +6558,8 @@
     "url": "https://github.com/ruvnet/ruflo",
     "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
     "language": "TypeScript",
-    "stars": 83127,
-    "forks": 9805,
+    "stars": 83388,
+    "forks": 9858,
     "topics": [
       "agent-memory",
       "agent-orchestration",
@@ -6548,7 +6583,7 @@
       "vector-search"
     ],
     "created_at": "2025-06-02T21:24:20Z",
-    "pushed_at": "2026-12-07T18:12:37Z",
+    "pushed_at": "2026-12-08T17:07:57Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -6573,12 +6608,12 @@
     "enterprise_score": 9,
     "strategic_score": 85,
     "action_level": "strategic watch",
-    "stars_per_day": 150.05,
+    "stars_per_day": 150.25,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 150.0 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 150.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -7524,6 +7559,11 @@
         "date": "2026-12-08",
         "stars": 83127,
         "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 83388,
+        "momentum_score": 93
       }
     ]
   },
@@ -7534,7 +7574,7 @@
     "url": "https://github.com/nocobase/nocobase",
     "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
     "language": "TypeScript",
-    "stars": 25165,
+    "stars": 25174,
     "forks": 2976,
     "topics": [
       "admin-dashboard",
@@ -7559,7 +7599,7 @@
       "workflows"
     ],
     "created_at": "2020-10-24T07:27:48Z",
-    "pushed_at": "2026-12-08T02:55:50Z",
+    "pushed_at": "2026-12-08T17:50:46Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -7581,11 +7621,11 @@
     "strategic_score": 85,
     "action_level": "strategic watch",
     "stars_per_day": 11.25,
-    "momentum_score": 94,
+    "momentum_score": 93,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 11.3 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 11.3 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-11-26",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-26",
@@ -7641,6 +7681,11 @@
         "date": "2026-12-08",
         "stars": 25165,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 25174,
+        "momentum_score": 93
       }
     ]
   },
@@ -9017,8 +9062,8 @@
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "language": "Python",
-    "stars": 51030,
-    "forks": 7415,
+    "stars": 51149,
+    "forks": 7431,
     "topics": [
       "agent-skills",
       "agentic-skills",
@@ -9042,7 +9087,7 @@
       "skill-library"
     ],
     "created_at": "2026-01-14T17:48:09Z",
-    "pushed_at": "2026-12-07T16:56:21Z",
+    "pushed_at": "2026-12-08T22:41:34Z",
     "category": "AI Agent Framework",
     "subcategory": "Product Intelligence",
     "relevance": 39,
@@ -9064,12 +9109,12 @@
     "enterprise_score": 6,
     "strategic_score": 81,
     "action_level": "strategic watch",
-    "stars_per_day": 155.58,
+    "stars_per_day": 155.47,
     "momentum_score": 95,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 155.6 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
+    "repository_review": "Ecosystem Leader project with 155.5 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-07-09",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-07-09",
@@ -9805,6 +9850,11 @@
         "date": "2026-12-08",
         "stars": 51030,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 51149,
+        "momentum_score": 95
       }
     ]
   },
@@ -9815,8 +9865,8 @@
     "url": "https://github.com/mlflow/mlflow",
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "language": "Python",
-    "stars": 29135,
-    "forks": 6723,
+    "stars": 29152,
+    "forks": 6731,
     "topics": [
       "agentops",
       "agents",
@@ -9840,7 +9890,7 @@
       "tracing"
     ],
     "created_at": "2018-06-05T16:05:58Z",
-    "pushed_at": "2026-12-08T01:48:17Z",
+    "pushed_at": "2026-12-09T00:02:18Z",
     "category": "AI Infrastructure",
     "subcategory": "Evaluation / Observability",
     "relevance": 39,
@@ -9862,12 +9912,12 @@
     "enterprise_score": 6,
     "strategic_score": 81,
     "action_level": "strategic watch",
-    "stars_per_day": 9.37,
+    "stars_per_day": 9.38,
     "momentum_score": 94,
     "maturity_level": "ecosystem leader",
     "repository_review": "Ecosystem Leader project with 9.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -10808,6 +10858,11 @@
         "date": "2026-12-08",
         "stars": 29135,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 29152,
+        "momentum_score": 94
       }
     ]
   },
@@ -10818,7 +10873,7 @@
     "url": "https://github.com/arc53/DocsGPT",
     "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
     "language": "Python",
-    "stars": 18406,
+    "stars": 18409,
     "forks": 2289,
     "topics": [
       "agent-builder",
@@ -10843,7 +10898,7 @@
       "transformers"
     ],
     "created_at": "2023-02-02T11:03:23Z",
-    "pushed_at": "2026-12-07T18:14:25Z",
+    "pushed_at": "2026-12-08T20:53:40Z",
     "category": "Agentic Enterprise",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -10866,12 +10921,12 @@
     "enterprise_score": 9,
     "strategic_score": 81,
     "action_level": "strategic watch",
-    "stars_per_day": 13.1,
+    "stars_per_day": 13.09,
     "momentum_score": 93,
     "maturity_level": "established",
     "repository_review": "Established project with 13.1 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'strategic watch'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -11581,6 +11636,11 @@
       {
         "date": "2026-12-08",
         "stars": 18406,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 18409,
         "momentum_score": 93
       }
     ]
@@ -14216,6 +14276,109 @@
     ]
   },
   {
+    "full_name": "N1nEmAn/sapper-v2",
+    "name": "sapper-v2",
+    "owner": "N1nEmAn",
+    "url": "https://github.com/N1nEmAn/sapper-v2",
+    "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
+    "language": "Python",
+    "stars": 2965,
+    "forks": 1432,
+    "topics": [
+      "agentic-workflows",
+      "ai-agents",
+      "ai-security",
+      "autonomous-agents",
+      "claude-code",
+      "ctf",
+      "cybersecurity",
+      "fact-graph",
+      "llm",
+      "multi-agent",
+      "pentest",
+      "swarm-intelligence"
+    ],
+    "created_at": "2026-10-30T15:12:35Z",
+    "pushed_at": "2026-12-08T13:00:45Z",
+    "category": "AI Agent Framework",
+    "subcategory": "Enterprise Workflow",
+    "relevance": 49,
+    "modules": [
+      "Agent runtime",
+      "Workflow orchestration",
+      "Tool integration"
+    ],
+    "scenarios": [
+      "Build task-oriented AI agents with tool use and planning.",
+      "Automate enterprise workflows and internal knowledge operations."
+    ],
+    "risk_flags": [
+      "docs need review"
+    ],
+    "commerce_score": 3,
+    "enterprise_score": 6,
+    "strategic_score": 79,
+    "action_level": "prototype pattern",
+    "stars_per_day": 74.12,
+    "momentum_score": 96,
+    "maturity_level": "established",
+    "repository_review": "Established project with 74.1 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "first_seen_date": "2026-11-07",
+    "last_seen_date": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-11-07",
+        "stars": 1525,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-08",
+        "stars": 1597,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-11-09",
+        "stars": 1788,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-10",
+        "stars": 1858,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-11-11",
+        "stars": 1974,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-12",
+        "stars": 2018,
+        "momentum_score": 96
+      },
+      {
+        "date": "2026-11-13",
+        "stars": 2041,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-11-14",
+        "stars": 2086,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-15",
+        "stars": 2108,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 2965,
+        "momentum_score": 96
+      }
+    ]
+  },
+  {
     "full_name": "mdiri-ai/SoduWork",
     "name": "SoduWork",
     "owner": "mdiri-ai",
@@ -14314,104 +14477,6 @@
       {
         "date": "2026-11-18",
         "stars": 2830,
-        "momentum_score": 93
-      }
-    ]
-  },
-  {
-    "full_name": "N1nEmAn/sapper-v2",
-    "name": "sapper-v2",
-    "owner": "N1nEmAn",
-    "url": "https://github.com/N1nEmAn/sapper-v2",
-    "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
-    "language": "Python",
-    "stars": 2108,
-    "forks": 1073,
-    "topics": [
-      "agentic-workflows",
-      "ai-agents",
-      "ai-security",
-      "autonomous-agents",
-      "claude-code",
-      "ctf",
-      "cybersecurity",
-      "fact-graph",
-      "llm",
-      "multi-agent",
-      "pentest",
-      "swarm-intelligence"
-    ],
-    "created_at": "2026-10-30T15:12:35Z",
-    "pushed_at": "2026-11-11T12:18:45Z",
-    "category": "AI Agent Framework",
-    "subcategory": "Enterprise Workflow",
-    "relevance": 49,
-    "modules": [
-      "Agent runtime",
-      "Workflow orchestration",
-      "Tool integration"
-    ],
-    "scenarios": [
-      "Build task-oriented AI agents with tool use and planning.",
-      "Automate enterprise workflows and internal knowledge operations."
-    ],
-    "risk_flags": [
-      "docs need review"
-    ],
-    "commerce_score": 3,
-    "enterprise_score": 6,
-    "strategic_score": 79,
-    "action_level": "prototype pattern",
-    "stars_per_day": 131.75,
-    "momentum_score": 93,
-    "maturity_level": "established",
-    "repository_review": "Established project with 131.8 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
-    "first_seen_date": "2026-11-07",
-    "last_seen_date": "2026-11-15",
-    "history": [
-      {
-        "date": "2026-11-07",
-        "stars": 1525,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-08",
-        "stars": 1597,
-        "momentum_score": 93
-      },
-      {
-        "date": "2026-11-09",
-        "stars": 1788,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-10",
-        "stars": 1858,
-        "momentum_score": 93
-      },
-      {
-        "date": "2026-11-11",
-        "stars": 1974,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-12",
-        "stars": 2018,
-        "momentum_score": 96
-      },
-      {
-        "date": "2026-11-13",
-        "stars": 2041,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-11-14",
-        "stars": 2086,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-15",
-        "stars": 2108,
         "momentum_score": 93
       }
     ]
@@ -15630,8 +15695,8 @@
     "url": "https://github.com/google/adk-python",
     "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
     "language": "Python",
-    "stars": 22593,
-    "forks": 4523,
+    "stars": 22599,
+    "forks": 4534,
     "topics": [
       "agent",
       "agentic",
@@ -15651,7 +15716,7 @@
       "multi-agents-collaboration"
     ],
     "created_at": "2025-04-01T20:44:40Z",
-    "pushed_at": "2026-12-08T00:52:08Z",
+    "pushed_at": "2026-12-08T23:54:08Z",
     "category": "AI Agent Framework",
     "subcategory": "Evaluation / Observability",
     "relevance": 39,
@@ -15673,12 +15738,12 @@
     "enterprise_score": 6,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 36.68,
-    "momentum_score": 96,
+    "stars_per_day": 36.63,
+    "momentum_score": 95,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 36.7 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 36.6 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -16619,6 +16684,11 @@
         "date": "2026-12-08",
         "stars": 22593,
         "momentum_score": 96
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 22599,
+        "momentum_score": 95
       }
     ]
   },
@@ -16922,8 +16992,8 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator",
     "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
     "language": "TypeScript",
-    "stars": 15564,
-    "forks": 2135,
+    "stars": 15607,
+    "forks": 2140,
     "topics": [
       "agent-fleet",
       "agent-ide",
@@ -16947,7 +17017,7 @@
       "skills"
     ],
     "created_at": "2026-02-13T09:52:36Z",
-    "pushed_at": "2026-12-08T02:47:37Z",
+    "pushed_at": "2026-12-08T23:55:46Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -16968,12 +17038,12 @@
     "enterprise_score": 6,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 52.23,
-    "momentum_score": 94,
+    "stars_per_day": 52.2,
+    "momentum_score": 93,
     "maturity_level": "established",
-    "repository_review": "Established project with 52.2 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Established project with 52.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-10-06",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-10-06",
@@ -17259,6 +17329,11 @@
         "date": "2026-12-08",
         "stars": 15564,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 15607,
+        "momentum_score": 93
       }
     ]
   },
@@ -17269,8 +17344,8 @@
     "url": "https://github.com/langchain4j/langchain4j",
     "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
     "language": "Java",
-    "stars": 13488,
-    "forks": 2735,
+    "stars": 13491,
+    "forks": 2740,
     "topics": [
       "agentic-ai",
       "agents",
@@ -17294,7 +17369,7 @@
       "vector-database"
     ],
     "created_at": "2023-06-20T15:30:29Z",
-    "pushed_at": "2026-12-08T02:36:27Z",
+    "pushed_at": "2026-12-08T10:54:55Z",
     "category": "AI Agent Framework",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -17319,12 +17394,12 @@
     "enterprise_score": 6,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 10.65,
-    "momentum_score": 96,
+    "stars_per_day": 10.64,
+    "momentum_score": 95,
     "maturity_level": "established",
-    "repository_review": "Established project with 10.6 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Established project with 10.6 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -18250,6 +18325,11 @@
         "date": "2026-12-08",
         "stars": 13488,
         "momentum_score": 96
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 13491,
+        "momentum_score": 95
       }
     ]
   },
@@ -18260,8 +18340,8 @@
     "url": "https://github.com/omnigent-ai/omnigent",
     "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
     "language": "Python",
-    "stars": 11709,
-    "forks": 1985,
+    "stars": 11722,
+    "forks": 1990,
     "topics": [
       "agent-framework",
       "agent-governance",
@@ -18281,7 +18361,7 @@
       "sandbox"
     ],
     "created_at": "2026-06-11T12:18:13Z",
-    "pushed_at": "2026-12-08T02:53:40Z",
+    "pushed_at": "2026-12-08T23:36:37Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -18301,12 +18381,12 @@
     "enterprise_score": 9,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 65.05,
-    "momentum_score": 96,
+    "stars_per_day": 64.76,
+    "momentum_score": 95,
     "maturity_level": "established",
-    "repository_review": "Established project with 65.0 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Established project with 64.8 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-06-26",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-06-26",
@@ -19107,6 +19187,11 @@
         "date": "2026-12-08",
         "stars": 11709,
         "momentum_score": 96
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 11722,
+        "momentum_score": 95
       }
     ]
   },
@@ -19361,8 +19446,8 @@
     "url": "https://github.com/iflytek/skillhub",
     "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
     "language": "Java",
-    "stars": 5543,
-    "forks": 830,
+    "stars": 5550,
+    "forks": 832,
     "topics": [
       "agent-framework",
       "ai-agent",
@@ -19385,7 +19470,7 @@
       "version-control"
     ],
     "created_at": "2026-03-11T12:17:05Z",
-    "pushed_at": "2026-12-08T02:39:01Z",
+    "pushed_at": "2026-12-08T12:50:28Z",
     "category": "Agentic Enterprise",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -19405,12 +19490,12 @@
     "enterprise_score": 9,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 20.38,
-    "momentum_score": 95,
+    "stars_per_day": 20.33,
+    "momentum_score": 94,
     "maturity_level": "established",
-    "repository_review": "Established project with 20.4 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Established project with 20.3 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-06-10",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-06-10",
@@ -20246,6 +20331,11 @@
         "date": "2026-12-08",
         "stars": 5543,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 5550,
+        "momentum_score": 94
       }
     ]
   },
@@ -20667,8 +20757,8 @@
     "url": "https://github.com/agentes-chat/agentes-chat",
     "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
     "language": "TypeScript",
-    "stars": 2241,
-    "forks": 472,
+    "stars": 2262,
+    "forks": 477,
     "topics": [
       "agentic-ai",
       "ai-agents",
@@ -20692,7 +20782,7 @@
       "team-chat"
     ],
     "created_at": "2026-11-09T00:50:28Z",
-    "pushed_at": "2026-12-08T02:53:45Z",
+    "pushed_at": "2026-12-08T23:58:39Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -20711,12 +20801,12 @@
     "enterprise_score": 9,
     "strategic_score": 75,
     "action_level": "prototype pattern",
-    "stars_per_day": 77.28,
-    "momentum_score": 96,
+    "stars_per_day": 75.4,
+    "momentum_score": 95,
     "maturity_level": "scaling",
-    "repository_review": "Scaling project with 77.3 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Scaling project with 75.4 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-11-12",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-12",
@@ -20837,6 +20927,11 @@
         "date": "2026-12-08",
         "stars": 2241,
         "momentum_score": 96
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 2262,
+        "momentum_score": 95
       }
     ]
   },
@@ -21183,8 +21278,8 @@
     "url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
     "language": "Python",
-    "stars": 50620,
-    "forks": 8815,
+    "stars": 50639,
+    "forks": 8816,
     "topics": [
       "agent-framework",
       "ai-agent",
@@ -21208,7 +21303,7 @@
       "workflow-automation"
     ],
     "created_at": "2026-02-01T07:16:15Z",
-    "pushed_at": "2026-12-08T02:40:02Z",
+    "pushed_at": "2026-12-08T18:08:39Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -21230,12 +21325,12 @@
     "enterprise_score": 3,
     "strategic_score": 73,
     "action_level": "prototype pattern",
-    "stars_per_day": 163.29,
-    "momentum_score": 97,
+    "stars_per_day": 162.83,
+    "momentum_score": 96,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 163.3 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 162.8 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -22181,6 +22276,11 @@
         "date": "2026-12-08",
         "stars": 50620,
         "momentum_score": 97
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 50639,
+        "momentum_score": 96
       }
     ]
   },
@@ -22191,8 +22291,8 @@
     "url": "https://github.com/openai/openai-agents-python",
     "description": "A lightweight, powerful framework for multi-agent workflows",
     "language": "Python",
-    "stars": 31083,
-    "forks": 5188,
+    "stars": 31110,
+    "forks": 5197,
     "topics": [
       "agents",
       "ai",
@@ -22203,7 +22303,7 @@
       "python"
     ],
     "created_at": "2025-03-11T03:42:36Z",
-    "pushed_at": "2026-12-08T02:22:09Z",
+    "pushed_at": "2026-12-08T23:04:45Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -22225,12 +22325,12 @@
     "enterprise_score": 3,
     "strategic_score": 73,
     "action_level": "prototype pattern",
-    "stars_per_day": 48.8,
-    "momentum_score": 97,
+    "stars_per_day": 48.76,
+    "momentum_score": 96,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 48.8 stars/day, actively maintained, and 97/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 48.8 stars/day, actively maintained, and 96/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -23176,6 +23276,11 @@
         "date": "2026-12-08",
         "stars": 31083,
         "momentum_score": 97
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 31110,
+        "momentum_score": 96
       }
     ]
   },
@@ -24003,8 +24108,8 @@
     "url": "https://github.com/1jehuang/jcode",
     "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
     "language": "Rust",
-    "stars": 22384,
-    "forks": 2647,
+    "stars": 22399,
+    "forks": 2651,
     "topics": [
       "ai",
       "ai-agent",
@@ -24020,7 +24125,7 @@
       "tui"
     ],
     "created_at": "2026-01-05T09:43:36Z",
-    "pushed_at": "2026-12-08T02:37:58Z",
+    "pushed_at": "2026-12-09T00:02:06Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 49,
@@ -24042,12 +24147,12 @@
     "enterprise_score": 3,
     "strategic_score": 73,
     "action_level": "prototype pattern",
-    "stars_per_day": 66.42,
+    "stars_per_day": 66.27,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 66.4 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 66.3 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-10-17",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-10-17",
@@ -24273,6 +24378,11 @@
         "date": "2026-12-08",
         "stars": 22384,
         "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 22399,
+        "momentum_score": 93
       }
     ]
   },
@@ -24283,7 +24393,7 @@
     "url": "https://github.com/EKKOLearnAI/ekko-studio",
     "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
     "language": "TypeScript",
-    "stars": 11869,
+    "stars": 11876,
     "forks": 1481,
     "topics": [
       "agent",
@@ -24329,12 +24439,12 @@
     "enterprise_score": 3,
     "strategic_score": 73,
     "action_level": "prototype pattern",
-    "stars_per_day": 49.25,
-    "momentum_score": 93,
+    "stars_per_day": 49.07,
+    "momentum_score": 92,
     "maturity_level": "established",
-    "repository_review": "Established project with 49.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Established project with 49.1 stars/day, actively maintained, and 92/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-09-22",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-09-22",
@@ -24700,6 +24810,11 @@
         "date": "2026-12-08",
         "stars": 11869,
         "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 11876,
+        "momentum_score": 92
       }
     ]
   },
@@ -26921,8 +27036,8 @@
     "url": "https://github.com/langchain-ai/langchain",
     "description": "The agent engineering platform.",
     "language": "Python",
-    "stars": 150494,
-    "forks": 25247,
+    "stars": 150551,
+    "forks": 25254,
     "topics": [
       "agents",
       "ai",
@@ -26946,7 +27061,7 @@
       "typescript"
     ],
     "created_at": "2022-10-17T02:58:36Z",
-    "pushed_at": "2026-12-08T02:52:47Z",
+    "pushed_at": "2026-12-08T23:02:14Z",
     "category": "Agentic Enterprise",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -26971,12 +27086,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 99.47,
-    "momentum_score": 95,
+    "stars_per_day": 99.44,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 99.5 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 99.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -27922,6 +28037,11 @@
         "date": "2026-12-08",
         "stars": 150494,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 150551,
+        "momentum_score": 94
       }
     ]
   },
@@ -28484,8 +28604,8 @@
     "url": "https://github.com/zhayujie/CowAgent",
     "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
     "language": "Python",
-    "stars": 48273,
-    "forks": 10456,
+    "stars": 48282,
+    "forks": 10455,
     "topics": [
       "ai",
       "ai-agent",
@@ -28506,7 +28626,7 @@
       "skills"
     ],
     "created_at": "2022-08-07T08:33:41Z",
-    "pushed_at": "2026-12-08T02:19:33Z",
+    "pushed_at": "2026-12-08T14:26:36Z",
     "category": "AI Agent Framework",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -28530,12 +28650,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 30.48,
-    "momentum_score": 95,
+    "stars_per_day": 30.46,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 30.5 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 30.5 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -29476,6 +29596,11 @@
         "date": "2026-12-08",
         "stars": 48273,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 48282,
+        "momentum_score": 94
       }
     ]
   },
@@ -29486,8 +29611,8 @@
     "url": "https://github.com/langchain-ai/langgraph",
     "description": "Build resilient agents.",
     "language": "Python",
-    "stars": 45972,
-    "forks": 7975,
+    "stars": 46009,
+    "forks": 7986,
     "topics": [
       "agents",
       "ai",
@@ -29509,7 +29634,7 @@
       "rag"
     ],
     "created_at": "2023-08-09T18:33:12Z",
-    "pushed_at": "2026-12-08T00:40:53Z",
+    "pushed_at": "2026-12-08T22:33:47Z",
     "category": "Agentic Enterprise",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -29535,11 +29660,11 @@
     "strategic_score": 69,
     "action_level": "prototype pattern",
     "stars_per_day": 37.77,
-    "momentum_score": 95,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 37.8 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 37.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -30480,6 +30605,11 @@
         "date": "2026-12-08",
         "stars": 45972,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 46009,
+        "momentum_score": 94
       }
     ]
   },
@@ -31623,8 +31753,8 @@
     "url": "https://github.com/langfuse/langfuse",
     "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "language": "TypeScript",
-    "stars": 38338,
-    "forks": 4413,
+    "stars": 38372,
+    "forks": 4418,
     "topics": [
       "ai-gateway",
       "analytics",
@@ -31648,7 +31778,7 @@
       "self-hosted"
     ],
     "created_at": "2023-05-18T17:47:09Z",
-    "pushed_at": "2026-12-08T01:37:38Z",
+    "pushed_at": "2026-12-08T23:31:33Z",
     "category": "AI Infrastructure",
     "subcategory": "Evaluation / Observability",
     "relevance": 39,
@@ -31671,11 +31801,11 @@
     "strategic_score": 69,
     "action_level": "prototype pattern",
     "stars_per_day": 29.49,
-    "momentum_score": 91,
+    "momentum_score": 90,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 29.5 stars/day, actively maintained, and 91/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 29.5 stars/day, actively maintained, and 90/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-06-23",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-06-23",
@@ -32041,6 +32171,11 @@
         "date": "2026-12-08",
         "stars": 38338,
         "momentum_score": 91
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 38372,
+        "momentum_score": 90
       }
     ]
   },
@@ -32051,8 +32186,8 @@
     "url": "https://github.com/vxcontrol/pentagi",
     "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
     "language": "Go",
-    "stars": 35786,
-    "forks": 5856,
+    "stars": 35930,
+    "forks": 5887,
     "topics": [
       "ai-agents",
       "ai-security-tool",
@@ -32074,7 +32209,7 @@
       "self-hosted"
     ],
     "created_at": "2025-01-06T22:22:48Z",
-    "pushed_at": "2026-12-05T20:30:29Z",
+    "pushed_at": "2026-12-08T04:02:16Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -32093,12 +32228,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 51.2,
+    "stars_per_day": 51.18,
     "momentum_score": 94,
     "maturity_level": "ecosystem leader",
     "repository_review": "Ecosystem Leader project with 51.2 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -32249,6 +32384,11 @@
         "date": "2026-12-06",
         "stars": 35786,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 35930,
+        "momentum_score": 94
       }
     ]
   },
@@ -32377,8 +32517,8 @@
     "url": "https://github.com/simstudioai/sim",
     "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
     "language": "TypeScript",
-    "stars": 30274,
-    "forks": 3942,
+    "stars": 30282,
+    "forks": 3947,
     "topics": [
       "agent-workflow",
       "agentic-workflow",
@@ -32400,7 +32540,7 @@
       "typescript"
     ],
     "created_at": "2025-01-05T22:47:49Z",
-    "pushed_at": "2026-12-08T02:44:24Z",
+    "pushed_at": "2026-12-09T00:01:50Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -32425,12 +32565,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 43.13,
+    "stars_per_day": 43.08,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
     "repository_review": "Ecosystem Leader project with 43.1 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-30",
@@ -32440,6 +32580,11 @@
       {
         "date": "2026-12-08",
         "stars": 30274,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 30282,
         "momentum_score": 93
       }
     ]
@@ -32451,8 +32596,8 @@
     "url": "https://github.com/labring/FastGPT",
     "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
     "language": "TypeScript",
-    "stars": 30161,
-    "forks": 7390,
+    "stars": 30167,
+    "forks": 7389,
     "topics": [
       "agent",
       "claude",
@@ -32466,7 +32611,7 @@
       "workflow"
     ],
     "created_at": "2023-02-23T16:53:25Z",
-    "pushed_at": "2026-12-08T02:37:57Z",
+    "pushed_at": "2026-12-08T21:29:03Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -32490,12 +32635,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 21.79,
-    "momentum_score": 95,
+    "stars_per_day": 21.78,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 21.8 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 21.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-28",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-28",
@@ -33436,6 +33581,11 @@
         "date": "2026-12-08",
         "stars": 30161,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 30167,
+        "momentum_score": 94
       }
     ]
   },
@@ -33446,8 +33596,8 @@
     "url": "https://github.com/activepieces/activepieces",
     "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
     "language": "TypeScript",
-    "stars": 25944,
-    "forks": 4616,
+    "stars": 25960,
+    "forks": 4624,
     "topics": [
       "ai-agent",
       "ai-agent-tools",
@@ -33464,7 +33614,7 @@
       "workflows"
     ],
     "created_at": "2022-12-03T02:52:46Z",
-    "pushed_at": "2026-12-08T00:29:34Z",
+    "pushed_at": "2026-12-08T22:38:11Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -33487,11 +33637,11 @@
     "strategic_score": 69,
     "action_level": "prototype pattern",
     "stars_per_day": 17.7,
-    "momentum_score": 95,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 17.7 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 17.7 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -34432,6 +34582,11 @@
         "date": "2026-12-08",
         "stars": 25944,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 25960,
+        "momentum_score": 94
       }
     ]
   },
@@ -35526,8 +35681,8 @@
     "url": "https://github.com/kortix-ai/CompanyOS",
     "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
     "language": "TypeScript",
-    "stars": 20869,
-    "forks": 3485,
+    "stars": 20873,
+    "forks": 3486,
     "topics": [
       "agent-orchestration",
       "agent-platform",
@@ -35549,7 +35704,7 @@
       "self-hosted-ai"
     ],
     "created_at": "2024-10-05T17:01:01Z",
-    "pushed_at": "2026-12-08T02:43:38Z",
+    "pushed_at": "2026-12-08T23:07:43Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -35571,12 +35726,12 @@
     "enterprise_score": 6,
     "strategic_score": 69,
     "action_level": "prototype pattern",
-    "stars_per_day": 26.28,
-    "momentum_score": 95,
+    "stars_per_day": 26.26,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 26.3 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Ecosystem Leader project with 26.3 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-11-27",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-27",
@@ -35627,6 +35782,11 @@
         "date": "2026-12-08",
         "stars": 20869,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 20873,
+        "momentum_score": 94
       }
     ]
   },
@@ -38313,6 +38473,148 @@
     ]
   },
   {
+    "full_name": "cloveric/tarobird",
+    "name": "tarobird",
+    "owner": "cloveric",
+    "url": "https://github.com/cloveric/tarobird",
+    "description": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
+    "language": "TypeScript",
+    "stars": 509,
+    "forks": 72,
+    "topics": [
+      "ade",
+      "agent-orchestration",
+      "agentic-development-environment",
+      "ai-agents",
+      "ai-assistant",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "deepseek",
+      "desktop-app",
+      "electron",
+      "instant-messaging",
+      "kimi-code",
+      "mobile-app",
+      "multi-agent",
+      "remote-access",
+      "self-hosted",
+      "workflow-automation"
+    ],
+    "created_at": "2026-11-05T00:22:56Z",
+    "pushed_at": "2026-12-08T14:35:43Z",
+    "category": "AI Agent Framework",
+    "subcategory": "Enterprise Workflow",
+    "relevance": 44,
+    "modules": [
+      "Agent runtime",
+      "Workflow orchestration",
+      "Tool integration"
+    ],
+    "scenarios": [
+      "Build task-oriented AI agents with tool use and planning.",
+      "Automate enterprise workflows and internal knowledge operations."
+    ],
+    "risk_flags": [
+      "docs need review",
+      "enterprise control gap",
+      "quality gate unclear"
+    ],
+    "commerce_score": 6,
+    "enterprise_score": 3,
+    "strategic_score": 68,
+    "action_level": "prototype pattern",
+    "stars_per_day": 14.97,
+    "momentum_score": 94,
+    "maturity_level": "emerging",
+    "repository_review": "Emerging project with 15.0 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "first_seen_date": "2026-11-21",
+    "last_seen_date": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-11-21",
+        "stars": 159,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-11-22",
+        "stars": 176,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-24",
+        "stars": 242,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-25",
+        "stars": 267,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-11-26",
+        "stars": 286,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-27",
+        "stars": 297,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-11-28",
+        "stars": 306,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 315,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-12-01",
+        "stars": 339,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-02",
+        "stars": 368,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 391,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-12-04",
+        "stars": 413,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-12-05",
+        "stars": 423,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-06",
+        "stars": 441,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-08",
+        "stars": 483,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 509,
+        "momentum_score": 94
+      }
+    ]
+  },
+  {
     "full_name": "mercurjs/mercur",
     "name": "mercur",
     "owner": "mercurjs",
@@ -38546,143 +38848,6 @@
         "date": "2026-11-20",
         "stars": 763,
         "momentum_score": 93
-      }
-    ]
-  },
-  {
-    "full_name": "cloveric/tarobird",
-    "name": "tarobird",
-    "owner": "cloveric",
-    "url": "https://github.com/cloveric/tarobird",
-    "description": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
-    "language": "TypeScript",
-    "stars": 483,
-    "forks": 69,
-    "topics": [
-      "ade",
-      "agent-orchestration",
-      "agentic-development-environment",
-      "ai-agents",
-      "ai-assistant",
-      "antigravity",
-      "claude-code",
-      "codex",
-      "codex-cli",
-      "deepseek",
-      "desktop-app",
-      "electron",
-      "instant-messaging",
-      "kimi-code",
-      "mobile-app",
-      "multi-agent",
-      "remote-access",
-      "self-hosted",
-      "workflow-automation"
-    ],
-    "created_at": "2026-11-05T00:22:56Z",
-    "pushed_at": "2026-12-08T00:26:07Z",
-    "category": "AI Agent Framework",
-    "subcategory": "Enterprise Workflow",
-    "relevance": 43,
-    "modules": [
-      "Agent runtime",
-      "Workflow orchestration",
-      "Tool integration"
-    ],
-    "scenarios": [
-      "Build task-oriented AI agents with tool use and planning.",
-      "Automate enterprise workflows and internal knowledge operations."
-    ],
-    "risk_flags": [
-      "docs need review",
-      "enterprise control gap",
-      "quality gate unclear"
-    ],
-    "commerce_score": 6,
-    "enterprise_score": 3,
-    "strategic_score": 66,
-    "action_level": "prototype pattern",
-    "stars_per_day": 14.64,
-    "momentum_score": 94,
-    "maturity_level": "emerging",
-    "repository_review": "Emerging project with 14.6 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
-    "first_seen_date": "2026-11-21",
-    "last_seen_date": "2026-12-08",
-    "history": [
-      {
-        "date": "2026-11-21",
-        "stars": 159,
-        "momentum_score": 93
-      },
-      {
-        "date": "2026-11-22",
-        "stars": 176,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-24",
-        "stars": 242,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-25",
-        "stars": 267,
-        "momentum_score": 93
-      },
-      {
-        "date": "2026-11-26",
-        "stars": 286,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-27",
-        "stars": 297,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-11-28",
-        "stars": 306,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-11-29",
-        "stars": 315,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-12-01",
-        "stars": 339,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-12-02",
-        "stars": 368,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-12-03",
-        "stars": 391,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-12-04",
-        "stars": 413,
-        "momentum_score": 95
-      },
-      {
-        "date": "2026-12-05",
-        "stars": 423,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-12-06",
-        "stars": 441,
-        "momentum_score": 94
-      },
-      {
-        "date": "2026-12-08",
-        "stars": 483,
-        "momentum_score": 94
       }
     ]
   },
@@ -39256,8 +39421,8 @@
     "url": "https://github.com/flyhero/antumi",
     "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
     "language": "TypeScript",
-    "stars": 1041,
-    "forks": 149,
+    "stars": 1093,
+    "forks": 154,
     "topics": [
       "acp",
       "agent-orchestration",
@@ -39274,7 +39439,7 @@
       "multi-agent"
     ],
     "created_at": "2026-09-25T08:18:28Z",
-    "pushed_at": "2026-12-08T02:10:31Z",
+    "pushed_at": "2026-12-08T16:30:09Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 39,
@@ -39295,12 +39460,12 @@
     "enterprise_score": 6,
     "strategic_score": 65,
     "action_level": "prototype pattern",
-    "stars_per_day": 14.07,
-    "momentum_score": 94,
+    "stars_per_day": 14.57,
+    "momentum_score": 93,
     "maturity_level": "scaling",
-    "repository_review": "Scaling project with 14.1 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
+    "repository_review": "Scaling project with 14.6 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'prototype pattern'.",
     "first_seen_date": "2026-12-05",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-12-05",
@@ -39316,6 +39481,11 @@
         "date": "2026-12-08",
         "stars": 1041,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 1093,
+        "momentum_score": 93
       }
     ]
   },
@@ -40289,8 +40459,8 @@
     "url": "https://github.com/LibreChat-AI/LibreChat",
     "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
     "language": "TypeScript",
-    "stars": 47945,
-    "forks": 9881,
+    "stars": 47992,
+    "forks": 9889,
     "topics": [
       "agentic-ai",
       "ai",
@@ -40314,7 +40484,7 @@
       "skills"
     ],
     "created_at": "2023-02-12T01:06:52Z",
-    "pushed_at": "2026-12-08T02:55:28Z",
+    "pushed_at": "2026-12-08T23:48:26Z",
     "category": "AI Agent Framework",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -40338,12 +40508,12 @@
     "enterprise_score": 3,
     "strategic_score": 63,
     "action_level": "clone and test",
-    "stars_per_day": 34.37,
-    "momentum_score": 95,
+    "stars_per_day": 34.38,
+    "momentum_score": 94,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 34.4 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Ecosystem Leader project with 34.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-09-26",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-09-26",
@@ -40404,6 +40574,11 @@
         "date": "2026-12-08",
         "stars": 47945,
         "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 47992,
+        "momentum_score": 94
       }
     ]
   },
@@ -40470,8 +40645,8 @@
     "url": "https://github.com/Tencent/WeKnora",
     "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
     "language": "Go",
-    "stars": 39070,
-    "forks": 5542,
+    "stars": 39132,
+    "forks": 5559,
     "topics": [
       "agent",
       "agentic",
@@ -40495,7 +40670,7 @@
       "wiki"
     ],
     "created_at": "2025-07-22T08:01:23Z",
-    "pushed_at": "2026-12-07T09:15:46Z",
+    "pushed_at": "2026-12-08T08:44:06Z",
     "category": "AI Infrastructure",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -40517,12 +40692,12 @@
     "enterprise_score": 3,
     "strategic_score": 63,
     "action_level": "clone and test",
-    "stars_per_day": 77.52,
+    "stars_per_day": 77.49,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
     "repository_review": "Ecosystem Leader project with 77.5 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -41428,6 +41603,11 @@
         "date": "2026-12-08",
         "stars": 39070,
         "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 39132,
+        "momentum_score": 93
       }
     ]
   },
@@ -42249,8 +42429,8 @@
     "url": "https://github.com/OpenByteInc/QuantDinger",
     "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
     "language": "Python",
-    "stars": 14262,
-    "forks": 2913,
+    "stars": 14282,
+    "forks": 2916,
     "topics": [
       "agentic-ai",
       "ai-agents",
@@ -42274,7 +42454,7 @@
       "technical-analysis"
     ],
     "created_at": "2025-12-28T18:39:26Z",
-    "pushed_at": "2026-12-07T17:06:38Z",
+    "pushed_at": "2026-12-08T16:46:53Z",
     "category": "AI Agent Framework",
     "subcategory": "Agent Runtime",
     "relevance": 39,
@@ -42293,12 +42473,12 @@
     "enterprise_score": 3,
     "strategic_score": 63,
     "action_level": "clone and test",
-    "stars_per_day": 41.34,
+    "stars_per_day": 41.28,
     "momentum_score": 94,
     "maturity_level": "established",
     "repository_review": "Established project with 41.3 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-07-19",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-07-19",
@@ -42593,6 +42773,11 @@
       {
         "date": "2026-12-08",
         "stars": 14262,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 14282,
         "momentum_score": 94
       }
     ]
@@ -44865,8 +45050,8 @@
     "url": "https://github.com/future-agi/future-agi",
     "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
     "language": "Python",
-    "stars": 2321,
-    "forks": 745,
+    "stars": 2323,
+    "forks": 747,
     "topics": [
       "agent-evaluation",
       "ai-agents",
@@ -44890,7 +45075,7 @@
       "tracing"
     ],
     "created_at": "2026-04-23T14:11:31Z",
-    "pushed_at": "2026-12-08T02:56:37Z",
+    "pushed_at": "2026-12-09T00:02:36Z",
     "category": "AI Infrastructure",
     "subcategory": "Knowledge / RAG",
     "relevance": 39,
@@ -44913,12 +45098,12 @@
     "enterprise_score": 3,
     "strategic_score": 63,
     "action_level": "clone and test",
-    "stars_per_day": 10.14,
+    "stars_per_day": 10.1,
     "momentum_score": 95,
     "maturity_level": "scaling",
     "repository_review": "Scaling project with 10.1 stars/day, actively maintained, and 95/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-30",
@@ -45568,6 +45753,11 @@
       {
         "date": "2026-12-08",
         "stars": 2321,
+        "momentum_score": 95
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 2323,
         "momentum_score": 95
       }
     ]
@@ -46400,7 +46590,7 @@
     "url": "https://github.com/xixihhhh/clipforge",
     "description": "ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator.",
     "language": "TypeScript",
-    "stars": 1587,
+    "stars": 1604,
     "forks": 365,
     "topics": [
       "ai-ugc",
@@ -46446,12 +46636,12 @@
     "enterprise_score": 0,
     "strategic_score": 61,
     "action_level": "clone and test",
-    "stars_per_day": 6.1,
-    "momentum_score": 78,
+    "stars_per_day": 6.15,
+    "momentum_score": 77,
     "maturity_level": "scaling",
-    "repository_review": "Scaling project with 6.1 stars/day, actively maintained, and 78/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Scaling project with 6.1 stars/day, actively maintained, and 77/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-06-27",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-06-27",
@@ -46817,6 +47007,11 @@
         "date": "2026-12-08",
         "stars": 1587,
         "momentum_score": 78
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 1604,
+        "momentum_score": 77
       }
     ]
   },
@@ -47419,8 +47614,8 @@
     "url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "language": "TypeScript",
-    "stars": 211824,
-    "forks": 61624,
+    "stars": 213543,
+    "forks": 61785,
     "topics": [
       "ai",
       "apis",
@@ -47444,7 +47639,7 @@
       "workflow-automation"
     ],
     "created_at": "2019-06-22T09:24:21Z",
-    "pushed_at": "2026-11-24T00:47:19Z",
+    "pushed_at": "2026-12-09T00:00:52Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 29,
@@ -47465,12 +47660,12 @@
     "enterprise_score": 6,
     "strategic_score": 59,
     "action_level": "clone and test",
-    "stars_per_day": 78.16,
+    "stars_per_day": 78.31,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 78.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Ecosystem Leader project with 78.3 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-11-24",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -47875,6 +48070,11 @@
       {
         "date": "2026-11-22",
         "stars": 211824,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 213543,
         "momentum_score": 93
       }
     ]
@@ -48559,7 +48759,7 @@
     "url": "https://github.com/recommenders-team/recommenders",
     "description": "Best Practices on Recommendation Systems",
     "language": "Python",
-    "stars": 22026,
+    "stars": 22028,
     "forks": 3335,
     "topics": [
       "ai",
@@ -48603,11 +48803,11 @@
     "strategic_score": 59,
     "action_level": "clone and test",
     "stars_per_day": 7.34,
-    "momentum_score": 81,
+    "momentum_score": 80,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 7.3 stars/day, actively maintained, and 81/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Ecosystem Leader project with 7.3 stars/day, actively maintained, and 80/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -49463,6 +49663,11 @@
         "date": "2026-12-08",
         "stars": 22026,
         "momentum_score": 81
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 22028,
+        "momentum_score": 80
       }
     ]
   },
@@ -49473,7 +49678,7 @@
     "url": "https://github.com/yournextstore/yournextstore",
     "description": "AI-Native Open-Source Next.js commerce. Powered by Stripe. Ultra fast with typesafe Commerce SDK. Built for AI development (Claude, Codex,   Cursor).",
     "language": "TypeScript",
-    "stars": 5556,
+    "stars": 5559,
     "forks": 679,
     "topics": [
       "ai-friendly",
@@ -49487,7 +49692,7 @@
       "typescript"
     ],
     "created_at": "2024-08-05T19:31:52Z",
-    "pushed_at": "2026-12-07T15:02:41Z",
+    "pushed_at": "2026-12-08T20:26:31Z",
     "category": "AI Commerce",
     "subcategory": "Commerce Agent",
     "relevance": 29,
@@ -49508,12 +49713,12 @@
     "enterprise_score": 3,
     "strategic_score": 59,
     "action_level": "clone and test",
-    "stars_per_day": 6.5,
+    "stars_per_day": 6.49,
     "momentum_score": 74,
     "maturity_level": "established",
     "repository_review": "Established project with 6.5 stars/day, actively maintained, and 74/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -50399,6 +50604,11 @@
         "date": "2026-12-08",
         "stars": 5556,
         "momentum_score": 74
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 5559,
+        "momentum_score": 74
       }
     ]
   },
@@ -50461,6 +50671,73 @@
       {
         "date": "2026-06-28",
         "stars": 2721,
+        "momentum_score": 93
+      }
+    ]
+  },
+  {
+    "full_name": "agentvivekkumar/dontbemichael",
+    "name": "dontbemichael",
+    "owner": "agentvivekkumar",
+    "url": "https://github.com/agentvivekkumar/dontbemichael",
+    "description": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
+    "language": "TypeScript",
+    "stars": 1040,
+    "forks": 544,
+    "topics": [
+      "agentic",
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "anthropic",
+      "business-automation",
+      "claude",
+      "claude-code",
+      "desktop-app",
+      "electron",
+      "email-automation",
+      "local-first",
+      "macos",
+      "multi-agent",
+      "office-automation",
+      "open-source",
+      "privacy",
+      "small-business",
+      "windows"
+    ],
+    "created_at": "2026-09-15T03:39:15Z",
+    "pushed_at": "2026-12-08T19:14:18Z",
+    "category": "AI Agent Framework",
+    "subcategory": "Enterprise Workflow",
+    "relevance": 39,
+    "modules": [
+      "Agent runtime",
+      "Workflow orchestration",
+      "Tool integration"
+    ],
+    "scenarios": [
+      "Build task-oriented AI agents with tool use and planning."
+    ],
+    "risk_flags": [
+      "docs need review",
+      "enterprise control gap",
+      "quality gate unclear"
+    ],
+    "commerce_score": 3,
+    "enterprise_score": 3,
+    "strategic_score": 59,
+    "action_level": "clone and test",
+    "stars_per_day": 12.24,
+    "momentum_score": 93,
+    "maturity_level": "scaling",
+    "repository_review": "Scaling project with 12.2 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "first_seen_date": "2026-12-09",
+    "last_seen_date": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "stars": 1040,
         "momentum_score": 93
       }
     ]
@@ -50596,6 +50873,61 @@
         "date": "2026-09-24",
         "stars": 223,
         "momentum_score": 93
+      }
+    ]
+  },
+  {
+    "full_name": "lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
+    "name": "coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
+    "owner": "lashbrookauda-design",
+    "url": "https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
+    "description": "第 6 届《财富》Brainstorm AI 峰会在旧金山举行，多位科技 CEO 预测下一购物季绝大多数消费者将使用 AI 智能体比价下单——深度解析跨境电商卖家与数字营销团队怎么用 CoreGold 虚拟卡 抢占智能体流量与海外投流先机。",
+    "language": "Unknown",
+    "stars": 11,
+    "forks": 0,
+    "topics": [
+      "ai",
+      "coregold",
+      "shopping",
+      "vcc"
+    ],
+    "created_at": "2026-12-08T07:50:59Z",
+    "pushed_at": "2026-12-08T07:53:24Z",
+    "category": "AI Commerce",
+    "subcategory": "Commerce Agent",
+    "relevance": 37,
+    "modules": [
+      "Agent runtime",
+      "Workflow orchestration",
+      "Tool integration",
+      "Product intelligence",
+      "Recommendation engine"
+    ],
+    "scenarios": [
+      "Build task-oriented AI agents with tool use and planning.",
+      "Improve AI shopping discovery, product comparison, and conversion assistance."
+    ],
+    "risk_flags": [
+      "license unknown",
+      "docs need review",
+      "enterprise control gap",
+      "quality gate unclear"
+    ],
+    "commerce_score": 9,
+    "enterprise_score": 0,
+    "strategic_score": 59,
+    "action_level": "clone and test",
+    "stars_per_day": 11.0,
+    "momentum_score": 78,
+    "maturity_level": "emerging",
+    "repository_review": "Emerging project with 11.0 stars/day, actively maintained, and 78/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "first_seen_date": "2026-12-09",
+    "last_seen_date": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "stars": 11,
+        "momentum_score": 78
       }
     ]
   },
@@ -50858,8 +51190,8 @@
     "url": "https://github.com/eduwxyz/tucano",
     "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.",
     "language": "TypeScript",
-    "stars": 524,
-    "forks": 102,
+    "stars": 525,
+    "forks": 103,
     "topics": [
       "agent-team",
       "agentic-ai",
@@ -50881,7 +51213,7 @@
       "windows"
     ],
     "created_at": "2026-10-28T04:27:38Z",
-    "pushed_at": "2026-12-08T02:01:37Z",
+    "pushed_at": "2026-12-08T19:57:20Z",
     "category": "AI Agent Framework",
     "subcategory": "Agent Runtime",
     "relevance": 34,
@@ -50902,12 +51234,12 @@
     "enterprise_score": 3,
     "strategic_score": 58,
     "action_level": "clone and test",
-    "stars_per_day": 12.78,
-    "momentum_score": 94,
+    "stars_per_day": 12.5,
+    "momentum_score": 93,
     "maturity_level": "emerging",
-    "repository_review": "Emerging project with 12.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Emerging project with 12.5 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-11-08",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-08",
@@ -50948,6 +51280,11 @@
         "date": "2026-12-08",
         "stars": 524,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 525,
+        "momentum_score": 93
       }
     ]
   },
@@ -50958,8 +51295,8 @@
     "url": "https://github.com/mhfed/vn-law-check",
     "description": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline",
     "language": "Python",
-    "stars": 524,
-    "forks": 118,
+    "stars": 525,
+    "forks": 119,
     "topics": [
       "agent-md",
       "agent-skills",
@@ -51004,12 +51341,12 @@
     "enterprise_score": 3,
     "strategic_score": 58,
     "action_level": "clone and test",
-    "stars_per_day": 14.56,
-    "momentum_score": 89,
+    "stars_per_day": 14.19,
+    "momentum_score": 88,
     "maturity_level": "emerging",
-    "repository_review": "Emerging project with 14.6 stars/day, actively maintained, and 89/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Emerging project with 14.2 stars/day, actively maintained, and 88/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-11-05",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-05",
@@ -51165,6 +51502,11 @@
         "date": "2026-12-08",
         "stars": 524,
         "momentum_score": 89
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 525,
+        "momentum_score": 88
       }
     ]
   },
@@ -51437,8 +51779,8 @@
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "language": "Python",
-    "stars": 39793,
-    "forks": 6478,
+    "stars": 39848,
+    "forks": 6488,
     "topics": [
       "ai-agent",
       "algorithmic-trading",
@@ -51452,7 +51794,7 @@
       "trading"
     ],
     "created_at": "2026-04-01T09:52:20Z",
-    "pushed_at": "2026-12-07T10:58:33Z",
+    "pushed_at": "2026-12-08T15:52:37Z",
     "category": "AI Agent Framework",
     "subcategory": "Agent Runtime",
     "relevance": 39,
@@ -51472,12 +51814,12 @@
     "enterprise_score": 0,
     "strategic_score": 57,
     "action_level": "clone and test",
-    "stars_per_day": 158.54,
+    "stars_per_day": 158.13,
     "momentum_score": 93,
     "maturity_level": "ecosystem leader",
-    "repository_review": "Ecosystem Leader project with 158.5 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Ecosystem Leader project with 158.1 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-05-29",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-05-29",
@@ -52417,6 +52759,11 @@
       {
         "date": "2026-12-08",
         "stars": 39793,
+        "momentum_score": 93
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 39848,
         "momentum_score": 93
       }
     ]
@@ -53745,11 +54092,11 @@
     "url": "https://github.com/awslabs/aidlc-workflows",
     "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
     "language": "TypeScript",
-    "stars": 6445,
-    "forks": 1163,
+    "stars": 6466,
+    "forks": 1167,
     "topics": [],
     "created_at": "2025-11-13T22:05:08Z",
-    "pushed_at": "2026-12-08T02:32:17Z",
+    "pushed_at": "2026-12-08T23:25:39Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 33,
@@ -53771,12 +54118,12 @@
     "enterprise_score": 3,
     "strategic_score": 57,
     "action_level": "clone and test",
-    "stars_per_day": 16.53,
-    "momentum_score": 94,
+    "stars_per_day": 16.54,
+    "momentum_score": 93,
     "maturity_level": "established",
-    "repository_review": "Established project with 16.5 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Established project with 16.5 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-11-27",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-11-27",
@@ -53817,6 +54164,11 @@
         "date": "2026-12-08",
         "stars": 6445,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 6466,
+        "momentum_score": 93
       }
     ]
   },
@@ -54530,8 +54882,8 @@
     "url": "https://github.com/infinitary-labs/infinitary-apps",
     "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
     "language": "TypeScript",
-    "stars": 825,
-    "forks": 142,
+    "stars": 852,
+    "forks": 149,
     "topics": [
       "agent-orchestration",
       "ai-agents",
@@ -54542,7 +54894,7 @@
       "open-source"
     ],
     "created_at": "2026-11-19T16:28:22Z",
-    "pushed_at": "2026-12-08T02:53:41Z",
+    "pushed_at": "2026-12-09T00:01:07Z",
     "category": "AI Agent Framework",
     "subcategory": "Enterprise Workflow",
     "relevance": 37,
@@ -54563,12 +54915,12 @@
     "enterprise_score": 3,
     "strategic_score": 56,
     "action_level": "clone and test",
-    "stars_per_day": 43.42,
+    "stars_per_day": 42.6,
     "momentum_score": 94,
     "maturity_level": "scaling",
-    "repository_review": "Scaling project with 43.4 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Scaling project with 42.6 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-12-05",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-12-05",
@@ -54583,6 +54935,11 @@
       {
         "date": "2026-12-08",
         "stars": 825,
+        "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 852,
         "momentum_score": 94
       }
     ]
@@ -54740,7 +55097,7 @@
     "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
     "description": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.",
     "language": "Markdown",
-    "stars": 824,
+    "stars": 828,
     "forks": 169,
     "topics": [
       "ai-course",
@@ -54750,7 +55107,7 @@
       "large-language-models"
     ],
     "created_at": "2026-09-23T08:04:42Z",
-    "pushed_at": "2026-12-08T02:56:22Z",
+    "pushed_at": "2026-12-08T03:09:42Z",
     "category": "AI Infrastructure",
     "subcategory": "Knowledge / RAG",
     "relevance": 36,
@@ -54773,12 +55130,12 @@
     "enterprise_score": 3,
     "strategic_score": 55,
     "action_level": "clone and test",
-    "stars_per_day": 10.84,
-    "momentum_score": 94,
+    "stars_per_day": 10.75,
+    "momentum_score": 93,
     "maturity_level": "emerging",
-    "repository_review": "Emerging project with 10.8 stars/day, actively maintained, and 94/100 momentum. Review first for reusable modules if action is 'clone and test'.",
+    "repository_review": "Emerging project with 10.8 stars/day, actively maintained, and 93/100 momentum. Review first for reusable modules if action is 'clone and test'.",
     "first_seen_date": "2026-09-27",
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
     "history": [
       {
         "date": "2026-09-27",
@@ -55084,6 +55441,11 @@
         "date": "2026-12-08",
         "stars": 824,
         "momentum_score": 94
+      },
+      {
+        "date": "2026-12-09",
+        "stars": 828,
+        "momentum_score": 93
       }
     ]
   },

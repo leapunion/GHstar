@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-08",
+  "report_date": "2026-12-09",
   "repo_count": 50,
   "active_7_days": 50,
   "active_30_days": 50,
@@ -10,58 +10,52 @@
     "AI Infrastructure": 5
   },
   "subcategory_distribution": {
-    "Enterprise Workflow": 28,
+    "Enterprise Workflow": 29,
     "Knowledge / RAG": 9,
-    "Agent Runtime": 4,
     "Commerce Agent": 4,
+    "Agent Runtime": 3,
     "Evaluation / Observability": 3,
     "Product Intelligence": 2
   },
   "language_distribution": {
-    "Python": 23,
-    "TypeScript": 20,
-    "Java": 3,
-    "Go": 1,
-    "HTML": 1,
+    "Python": 22,
+    "TypeScript": 21,
+    "Go": 2,
+    "Java": 2,
     "Markdown": 1,
-    "Rust": 1
+    "Rust": 1,
+    "Unknown": 1
   },
   "maturity_distribution": {
     "ecosystem leader": 27,
-    "established": 12,
+    "established": 11,
     "scaling": 7,
-    "emerging": 4
+    "emerging": 5
   },
   "action_distribution": {
-    "prototype pattern": 24,
-    "clone and test": 14,
+    "prototype pattern": 22,
+    "clone and test": 16,
     "strategic watch": 12
   },
   "watchlist_flags": {
-    "docs need review": 44,
-    "enterprise control gap": 42,
-    "quality gate unclear": 36
+    "docs need review": 45,
+    "enterprise control gap": 40,
+    "quality gate unclear": 34,
+    "license unknown": 1
   },
   "top_momentum": [
     {
-      "full_name": "rocketride-org/rocketride-server",
-      "momentum_score": 99,
-      "stars_per_day": 66.35,
-      "days_since_push": 0,
-      "action_level": "strategic watch"
-    },
-    {
       "full_name": "ascending-llc/jarvis-registry",
       "momentum_score": 98,
-      "stars_per_day": 10.12,
+      "stars_per_day": 10.13,
       "days_since_push": 1,
       "action_level": "strategic watch"
     },
     {
-      "full_name": "deepset-ai/haystack",
+      "full_name": "rocketride-org/rocketride-server",
       "momentum_score": 98,
-      "stars_per_day": 10.53,
-      "days_since_push": 0,
+      "stars_per_day": 66.12,
+      "days_since_push": 1,
       "action_level": "strategic watch"
     },
     {
@@ -72,49 +66,64 @@
       "action_level": "strategic watch"
     },
     {
+      "full_name": "deepset-ai/haystack",
+      "momentum_score": 97,
+      "stars_per_day": 10.53,
+      "days_since_push": 1,
+      "action_level": "strategic watch"
+    },
+    {
       "full_name": "paperclipai/paperclip",
-      "momentum_score": 98,
-      "stars_per_day": 428.04,
-      "days_since_push": 0,
+      "momentum_score": 97,
+      "stars_per_day": 427.3,
+      "days_since_push": 1,
       "action_level": "strategic watch"
     },
     {
       "full_name": "langgenius/dify",
-      "momentum_score": 97,
-      "stars_per_day": 121.71,
-      "days_since_push": 0,
+      "momentum_score": 96,
+      "stars_per_day": 121.67,
+      "days_since_push": 1,
       "action_level": "strategic watch"
     },
     {
       "full_name": "bytedance/deer-flow",
-      "momentum_score": 97,
-      "stars_per_day": 148.69,
-      "days_since_push": 0,
+      "momentum_score": 96,
+      "stars_per_day": 148.48,
+      "days_since_push": 1,
       "action_level": "strategic watch"
     },
     {
+      "full_name": "N1nEmAn/sapper-v2",
+      "momentum_score": 96,
+      "stars_per_day": 74.12,
+      "days_since_push": 1,
+      "action_level": "prototype pattern"
+    },
+    {
       "full_name": "HKUDS/nanobot",
-      "momentum_score": 97,
-      "stars_per_day": 163.29,
-      "days_since_push": 0,
+      "momentum_score": 96,
+      "stars_per_day": 162.83,
+      "days_since_push": 1,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "openai/openai-agents-python",
-      "momentum_score": 97,
-      "stars_per_day": 48.8,
-      "days_since_push": 0,
-      "action_level": "prototype pattern"
-    },
-    {
-      "full_name": "google/adk-python",
       "momentum_score": 96,
-      "stars_per_day": 36.68,
-      "days_since_push": 0,
+      "stars_per_day": 48.76,
+      "days_since_push": 1,
       "action_level": "prototype pattern"
     }
   ],
   "history": [
+    {
+      "report_date": "2026-12-09",
+      "repo_count": 50,
+      "markdown_path": "reports/2026-12-09.md",
+      "html_path": "public/report.html",
+      "json_path": "public/data/latest.json",
+      "generated_at": "2026-12-09T00:03:27.529211+00:00"
+    },
     {
       "report_date": "2026-12-08",
       "repo_count": 50,
@@ -346,14 +355,6 @@
       "html_path": "public/report.html",
       "json_path": "public/data/latest.json",
       "generated_at": "2026-11-07T18:01:35.658100+00:00"
-    },
-    {
-      "report_date": "2026-11-06",
-      "repo_count": 50,
-      "markdown_path": "reports/2026-11-06.md",
-      "html_path": "public/report.html",
-      "json_path": "public/data/latest.json",
-      "generated_at": "2026-11-06T19:57:09.466916+00:00"
     }
   ]
 }
