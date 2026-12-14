@@ -1,17 +1,17 @@
 {
-  "report_date": "2026-12-13",
+  "report_date": "2026-12-14",
   "repo_count": 50,
   "active_7_days": 50,
   "active_30_days": 50,
   "category_distribution": {
-    "AI Agent Framework": 33,
-    "Agentic Enterprise": 7,
+    "AI Agent Framework": 32,
+    "Agentic Enterprise": 8,
     "AI Commerce": 5,
     "AI Infrastructure": 5
   },
   "subcategory_distribution": {
-    "Enterprise Workflow": 28,
-    "Knowledge / RAG": 9,
+    "Enterprise Workflow": 27,
+    "Knowledge / RAG": 10,
     "Agent Runtime": 4,
     "Commerce Agent": 4,
     "Evaluation / Observability": 3,
@@ -28,10 +28,10 @@
     "Unknown": 1
   },
   "maturity_distribution": {
-    "ecosystem leader": 26,
-    "established": 11,
-    "scaling": 9,
-    "emerging": 4
+    "ecosystem leader": 25,
+    "established": 12,
+    "scaling": 8,
+    "emerging": 5
   },
   "action_distribution": {
     "prototype pattern": 22,
@@ -48,75 +48,83 @@
     {
       "full_name": "rocketride-org/rocketride-server",
       "momentum_score": 99,
-      "stars_per_day": 65.18,
+      "stars_per_day": 64.94,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
-      "full_name": "ascending-llc/jarvis-registry",
-      "momentum_score": 98,
-      "stars_per_day": 10.12,
-      "days_since_push": 1,
-      "action_level": "strategic watch"
-    },
-    {
       "full_name": "dataelement/bisheng",
-      "momentum_score": 98,
+      "momentum_score": 99,
       "stars_per_day": 10.46,
-      "days_since_push": 1,
+      "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "paperclipai/paperclip",
       "momentum_score": 98,
-      "stars_per_day": 424.38,
+      "stars_per_day": 423.85,
       "days_since_push": 0,
+      "action_level": "strategic watch"
+    },
+    {
+      "full_name": "ascending-llc/jarvis-registry",
+      "momentum_score": 97,
+      "stars_per_day": 10.13,
+      "days_since_push": 2,
       "action_level": "strategic watch"
     },
     {
       "full_name": "langgenius/dify",
       "momentum_score": 97,
-      "stars_per_day": 121.51,
+      "stars_per_day": 121.46,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "bytedance/deer-flow",
       "momentum_score": 97,
-      "stars_per_day": 147.7,
+      "stars_per_day": 147.48,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "HKUDS/nanobot",
       "momentum_score": 97,
-      "stars_per_day": 161.05,
+      "stars_per_day": 160.58,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "openai/openai-agents-python",
       "momentum_score": 97,
-      "stars_per_day": 48.57,
+      "stars_per_day": 48.56,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "alibaba/spring-ai-alibaba",
       "momentum_score": 97,
-      "stars_per_day": 13.63,
+      "stars_per_day": 13.62,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
-      "full_name": "deepset-ai/haystack",
+      "full_name": "omnigent-ai/omnigent",
       "momentum_score": 96,
-      "stars_per_day": 10.52,
-      "days_since_push": 2,
-      "action_level": "strategic watch"
+      "stars_per_day": 63.39,
+      "days_since_push": 0,
+      "action_level": "prototype pattern"
     }
   ],
   "history": [
+    {
+      "report_date": "2026-12-14",
+      "repo_count": 50,
+      "markdown_path": "reports/2026-12-14.md",
+      "html_path": "public/report.html",
+      "json_path": "public/data/latest.json",
+      "generated_at": "2026-12-14T04:22:28.170559+00:00"
+    },
     {
       "report_date": "2026-12-13",
       "repo_count": 50,
@@ -348,14 +356,6 @@
       "html_path": "public/report.html",
       "json_path": "public/data/latest.json",
       "generated_at": "2026-11-12T20:47:12.551024+00:00"
-    },
-    {
-      "report_date": "2026-11-11",
-      "repo_count": 50,
-      "markdown_path": "reports/2026-11-11.md",
-      "html_path": "public/report.html",
-      "json_path": "public/data/latest.json",
-      "generated_at": "2026-11-11T20:10:34.752122+00:00"
     }
   ]
 }
