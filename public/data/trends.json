@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-17",
   "repo_count": 50,
   "active_7_days": 50,
   "active_30_days": 50,
@@ -10,54 +10,53 @@
     "AI Infrastructure": 5
   },
   "subcategory_distribution": {
-    "Enterprise Workflow": 29,
+    "Enterprise Workflow": 28,
     "Knowledge / RAG": 9,
     "Commerce Agent": 5,
-    "Agent Runtime": 3,
+    "Agent Runtime": 4,
     "Evaluation / Observability": 3,
     "Product Intelligence": 1
   },
   "language_distribution": {
-    "Python": 22,
+    "Python": 21,
     "TypeScript": 16,
     "Java": 3,
     "Go": 2,
     "HTML": 2,
     "JavaScript": 2,
+    "Rust": 2,
     "Markdown": 1,
-    "Rust": 1,
-    "Unknown": 1
+    "Shell": 1
   },
   "maturity_distribution": {
     "ecosystem leader": 26,
     "established": 10,
-    "scaling": 8,
-    "emerging": 6
+    "scaling": 10,
+    "emerging": 4
   },
   "action_distribution": {
-    "prototype pattern": 27,
+    "prototype pattern": 25,
     "strategic watch": 12,
-    "clone and test": 9,
+    "clone and test": 11,
     "read docs": 2
   },
   "watchlist_flags": {
-    "docs need review": 44,
-    "enterprise control gap": 41,
-    "quality gate unclear": 34,
-    "license unknown": 1
+    "docs need review": 43,
+    "enterprise control gap": 40,
+    "quality gate unclear": 34
   },
   "top_momentum": [
     {
       "full_name": "ascending-llc/jarvis-registry",
       "momentum_score": 99,
-      "stars_per_day": 10.05,
+      "stars_per_day": 10.04,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "rocketride-org/rocketride-server",
       "momentum_score": 99,
-      "stars_per_day": 64.47,
+      "stars_per_day": 64.23,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
@@ -71,54 +70,62 @@
     {
       "full_name": "deepset-ai/haystack",
       "momentum_score": 98,
-      "stars_per_day": 10.53,
+      "stars_per_day": 10.52,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "paperclipai/paperclip",
       "momentum_score": 98,
-      "stars_per_day": 423.56,
+      "stars_per_day": 422.9,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "langgenius/dify",
       "momentum_score": 97,
-      "stars_per_day": 121.41,
+      "stars_per_day": 121.36,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "bytedance/deer-flow",
       "momentum_score": 97,
-      "stars_per_day": 147.17,
+      "stars_per_day": 146.99,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "HKUDS/nanobot",
       "momentum_score": 97,
-      "stars_per_day": 159.73,
+      "stars_per_day": 159.34,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "openai/openai-agents-python",
       "momentum_score": 97,
-      "stars_per_day": 48.53,
+      "stars_per_day": 48.49,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
-      "full_name": "alibaba/spring-ai-alibaba",
+      "full_name": "jnMetaCode/agency-agents-zh",
       "momentum_score": 97,
-      "stars_per_day": 13.6,
+      "stars_per_day": 79.69,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     }
   ],
   "history": [
+    {
+      "report_date": "2026-12-17",
+      "repo_count": 50,
+      "markdown_path": "reports/2026-12-17.md",
+      "html_path": "public/report.html",
+      "json_path": "public/data/latest.json",
+      "generated_at": "2026-12-17T18:23:18.259659+00:00"
+    },
     {
       "report_date": "2026-12-16",
       "repo_count": 50,
@@ -350,14 +357,6 @@
       "html_path": "public/report.html",
       "json_path": "public/data/latest.json",
       "generated_at": "2026-11-15T19:21:45.328996+00:00"
-    },
-    {
-      "report_date": "2026-11-14",
-      "repo_count": 50,
-      "markdown_path": "reports/2026-11-14.md",
-      "html_path": "public/report.html",
-      "json_path": "public/data/latest.json",
-      "generated_at": "2026-11-14T18:43:54.616373+00:00"
     }
   ]
 }
