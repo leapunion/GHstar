@@ -1,11 +1,11 @@
 {
-  "report_date": "2026-12-20",
+  "report_date": "2026-12-21",
   "repo_count": 50,
   "active_7_days": 50,
   "active_30_days": 50,
   "category_distribution": {
-    "AI Agent Framework": 33,
-    "Agentic Enterprise": 7,
+    "AI Agent Framework": 34,
+    "Agentic Enterprise": 6,
     "AI Commerce": 5,
     "AI Infrastructure": 5
   },
@@ -18,106 +18,113 @@
     "Product Intelligence": 2
   },
   "language_distribution": {
-    "Python": 22,
-    "TypeScript": 17,
-    "Java": 3,
-    "HTML": 2,
-    "Rust": 2,
+    "Python": 24,
+    "TypeScript": 18,
+    "Java": 2,
+    "JavaScript": 2,
     "Go": 1,
-    "JavaScript": 1,
+    "HTML": 1,
     "Markdown": 1,
-    "Shell": 1
+    "Rust": 1
   },
   "maturity_distribution": {
-    "ecosystem leader": 27,
-    "established": 9,
-    "scaling": 9,
+    "ecosystem leader": 25,
+    "established": 12,
+    "scaling": 8,
     "emerging": 5
   },
   "action_distribution": {
-    "prototype pattern": 24,
-    "clone and test": 12,
+    "prototype pattern": 22,
+    "clone and test": 14,
     "strategic watch": 12,
     "read docs": 2
   },
   "watchlist_flags": {
-    "docs need review": 43,
-    "enterprise control gap": 40,
-    "quality gate unclear": 34
+    "docs need review": 45,
+    "enterprise control gap": 41,
+    "quality gate unclear": 33
   },
   "top_momentum": [
     {
-      "full_name": "rocketride-org/rocketride-server",
+      "full_name": "ascending-llc/jarvis-registry",
       "momentum_score": 99,
-      "stars_per_day": 63.56,
+      "stars_per_day": 10.09,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
-      "full_name": "ascending-llc/jarvis-registry",
-      "momentum_score": 98,
-      "stars_per_day": 10.07,
-      "days_since_push": 1,
+      "full_name": "rocketride-org/rocketride-server",
+      "momentum_score": 99,
+      "stars_per_day": 63.33,
+      "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
-      "full_name": "paperclipai/paperclip",
-      "momentum_score": 98,
-      "stars_per_day": 420.71,
+      "full_name": "dataelement/bisheng",
+      "momentum_score": 99,
+      "stars_per_day": 10.47,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "deepset-ai/haystack",
-      "momentum_score": 97,
+      "momentum_score": 98,
       "stars_per_day": 10.52,
-      "days_since_push": 1,
+      "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
-      "full_name": "dataelement/bisheng",
-      "momentum_score": 97,
-      "stars_per_day": 10.46,
-      "days_since_push": 2,
+      "full_name": "paperclipai/paperclip",
+      "momentum_score": 98,
+      "stars_per_day": 420.16,
+      "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "langgenius/dify",
       "momentum_score": 97,
-      "stars_per_day": 121.22,
+      "stars_per_day": 121.18,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
       "full_name": "bytedance/deer-flow",
       "momentum_score": 97,
-      "stars_per_day": 146.36,
+      "stars_per_day": 146.18,
       "days_since_push": 0,
       "action_level": "strategic watch"
     },
     {
+      "full_name": "N1nEmAn/sapper-v2",
+      "momentum_score": 97,
+      "stars_per_day": 60.37,
+      "days_since_push": 0,
+      "action_level": "prototype pattern"
+    },
+    {
       "full_name": "HKUDS/nanobot",
       "momentum_score": 97,
-      "stars_per_day": 158.05,
+      "stars_per_day": 157.63,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     },
     {
       "full_name": "openai/openai-agents-python",
       "momentum_score": 97,
-      "stars_per_day": 48.39,
-      "days_since_push": 0,
-      "action_level": "prototype pattern"
-    },
-    {
-      "full_name": "alibaba/spring-ai-alibaba",
-      "momentum_score": 97,
-      "stars_per_day": 13.55,
+      "stars_per_day": 48.4,
       "days_since_push": 0,
       "action_level": "prototype pattern"
     }
   ],
   "history": [
+    {
+      "report_date": "2026-12-21",
+      "repo_count": 50,
+      "markdown_path": "reports/2026-12-21.md",
+      "html_path": "public/report.html",
+      "json_path": "public/data/latest.json",
+      "generated_at": "2026-12-21T21:39:31.595178+00:00"
+    },
     {
       "report_date": "2026-12-20",
       "repo_count": 50,
@@ -349,14 +356,6 @@
       "html_path": "public/report.html",
       "json_path": "public/data/latest.json",
       "generated_at": "2026-11-19T21:28:23.476939+00:00"
-    },
-    {
-      "report_date": "2026-11-18",
-      "repo_count": 50,
-      "markdown_path": "reports/2026-11-18.md",
-      "html_path": "public/report.html",
-      "json_path": "public/data/latest.json",
-      "generated_at": "2026-11-18T21:23:51.738678+00:00"
     }
   ]
 }
